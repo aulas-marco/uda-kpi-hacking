@@ -1,6 +1,6 @@
 # Bibliografia
 
-Estas são as obras citadas nas seis aulas e na aplicação prática, com as páginas do site em que cada uma aparece.
+Esta página reúne as obras citadas nas seis aulas e na aplicação prática e indica em que páginas cada uma aparece.
 
 Austin, R. D. (1996). *Measuring and managing performance in organizations*. Dorset House.  
 Citada em [Aula 1](../aulas/aula-01-metricas-e-indicadores.md), [Aula 2](../aulas/aula-02-kpis.md), [Aula 3](../aulas/aula-03-eficiencia-eficacia-e-efetividade.md), [Aula 6](../aulas/aula-06-criterios-para-selecao-de-indicadores.md).
