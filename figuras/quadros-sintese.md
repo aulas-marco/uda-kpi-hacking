@@ -1,10 +1,10 @@
 # Quadros-síntese
 
-Cada quadro-síntese resume em uma imagem 16:9 o conteúdo central de uma página do site. Ele é a Figura 1 da página e aparece abaixo do primeiro parágrafo.
+Cada quadro-síntese resume em uma imagem 16:9 o conteúdo central de uma página do site. Nas aulas ele fica no resumo para consulta, depois de todos os exemplos. Na aplicação prática ele fica no fim da descrição do problema.
 
 | Arquivo | Página | Conteúdo |
 | --- | --- | --- |
-| `quadro-sintese-metricas-e-indicadores.svg` | [Métricas e indicadores](../docs/aulas/aula-01-metricas-e-indicadores.md) | Quadro-síntese em três painéis, em que o primeiro mostra as escolhas por trás de um número. O segundo mostra a métrica que recebe referência e pergunta e se torna indicador. O terceiro define validade e confiabilidade. |
+| `quadro-sintese-metricas-e-indicadores.svg` | [Métricas e indicadores](../docs/aulas/aula-01-metricas-e-indicadores.md) | Quadro-síntese em três painéis, em que o primeiro define os pedidos entregues no mês por uma distribuidora fictícia. O segundo mostra como os 2.000 pedidos se tornam um indicador. O terceiro define validade e confiabilidade. |
 | `quadro-sintese-kpis.svg` | [KPIs](../docs/aulas/aula-02-kpis.md) | Quadro-síntese em três painéis, em que o primeiro traz as perguntas da definição de KPI e o segundo mostra o retorno sobre o capital conforme o leitor. O terceiro compara a definição de Parmenter com a do curso. |
 | `quadro-sintese-eficiencia-eficacia-efetividade.svg` | [Eficiência, eficácia e efetividade](../docs/aulas/aula-03-eficiencia-eficacia-e-efetividade.md) | Quadro-síntese em três painéis sobre eficiência, eficácia e efetividade. Cada painel traz a pergunta do termo, a comparação que ele faz e um exemplo em um programa de treinamento. |
 | `quadro-sintese-metas-e-parametros.svg` | [Metas e parâmetros de referência](../docs/aulas/aula-04-metas-e-parametros-de-referencia.md) | Quadro-síntese em três painéis com a linha de base de 65%, o parâmetro de referência de 80% e a meta de 85%. Cada painel traz a pergunta correspondente e indica se o valor é um fato ou uma escolha. |
