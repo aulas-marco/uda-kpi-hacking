@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 690" width="1100" height="690" role="img" aria-labelledby="title desc">
+  <title id="title">As quatro combinações de confiabilidade e validade no tiro ao alvo</title>
+  <desc id="desc">Quatro alvos em duas linhas e duas colunas, cada um com cinco tiros e um losango que marca a média deles. O centro do alvo é o que se quer conhecer e cada tiro é uma medida. Na linha de cima os tiros estão juntos. No primeiro alvo, confiável e válido, eles estão no centro. No segundo, confiável e inválido, estão longe do centro e erram para o mesmo lado. Na linha de baixo os tiros estão espalhados. No terceiro alvo, pouco confiável e válido na média, eles cercam o centro e a média cai nele. No quarto, pouco confiável e inválido, eles se espalham longe do centro e a média também erra.</desc>
+  <defs>
+    <style>
+      .t { fill: #16243A; font-weight: 700; font-size: 20px; font-family: Arial, sans-serif; }
+      .d { fill: #425466; font-weight: 400; font-size: 18px; font-family: Arial, sans-serif; }
+      .dn { fill: #16243A; font-weight: 400; font-size: 18px; font-family: Arial, sans-serif; }
+      .ok { fill: #2A8A9B; font-weight: 700; font-size: 18px; font-family: Arial, sans-serif; }
+      .no { fill: #B3261E; font-weight: 700; font-size: 18px; font-family: Arial, sans-serif; }
+    </style>
+
+  </defs>
+  <rect width="1100" height="690" fill="#FFFFFF"/>
+  <circle cx="45" cy="36" r="9" fill="#16243A"/>
+  <text class="dn" x="64" y="42">um tiro é uma medida</text>
+  <path d="M330 25 L341 36 L330 47 L319 36 Z" fill="#F2B84B" stroke="#16243A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text class="dn" x="350" y="42">média dos cinco tiros</text>
+  <circle cx="620" cy="36" r="11" fill="#2A8A9B"/>
+  <text class="dn" x="640" y="42">o centro é o que se quer conhecer</text>
+  <line x1="30" y1="66" x2="1070" y2="66" stroke="#D5E3EA" stroke-width="1.5"/>
+  <circle cx="165" cy="218" r="128" fill="#E8F6F8" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="165" cy="218" r="96" fill="#FFFFFF" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="165" cy="218" r="64" fill="#E8F6F8" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="165" cy="218" r="32" fill="#FFFFFF" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="165" cy="218" r="11" fill="#2A8A9B"/>
+  <circle cx="167" cy="196" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="186" cy="212" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="177" cy="235" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="151" cy="236" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="144" cy="211" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M165 207 L176 218 L165 229 L154 218 Z" fill="#F2B84B" stroke="#16243A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text class="t" x="317" y="156">Confiável</text>
+  <text class="t" x="317" y="183">e válido</text>
+  <text class="d" x="317" y="220">tiros juntos</text>
+  <text class="d" x="317" y="245">no centro</text>
+  <text class="ok" x="317" y="280">Cada medida acerta</text>
+  <circle cx="710" cy="218" r="128" fill="#E8F6F8" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="710" cy="218" r="96" fill="#FFFFFF" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="710" cy="218" r="64" fill="#E8F6F8" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="710" cy="218" r="32" fill="#FFFFFF" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="710" cy="218" r="11" fill="#2A8A9B"/>
+  <circle cx="774" cy="140" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="793" cy="156" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="784" cy="179" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="758" cy="180" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="751" cy="155" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M772 151 L783 162 L772 173 L761 162 Z" fill="#F2B84B" stroke="#16243A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text class="t" x="862" y="156">Confiável</text>
+  <text class="t" x="862" y="183">e inválido</text>
+  <text class="d" x="862" y="220">tiros juntos</text>
+  <text class="d" x="862" y="245">longe do centro</text>
+  <text class="no" x="862" y="280">Todas erram para</text>
+  <text class="no" x="862" y="306">o mesmo lado</text>
+  <circle cx="165" cy="522" r="128" fill="#E8F6F8" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="165" cy="522" r="96" fill="#FFFFFF" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="165" cy="522" r="64" fill="#E8F6F8" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="165" cy="522" r="32" fill="#FFFFFF" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="165" cy="522" r="11" fill="#2A8A9B"/>
+  <circle cx="87" cy="488" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="193" cy="438" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="247" cy="530" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="187" cy="602" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="111" cy="552" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M165 511 L176 522 L165 533 L154 522 Z" fill="#F2B84B" stroke="#16243A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text class="t" x="317" y="460">Pouco confiável</text>
+  <text class="t" x="317" y="487">e válido na média</text>
+  <text class="d" x="317" y="524">tiros espalhados</text>
+  <text class="d" x="317" y="549">em volta do centro</text>
+  <text class="t" x="317" y="584">Cada medida erra e</text>
+  <text class="t" x="317" y="610">só a média acerta</text>
+  <circle cx="710" cy="522" r="128" fill="#E8F6F8" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="710" cy="522" r="96" fill="#FFFFFF" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="710" cy="522" r="64" fill="#E8F6F8" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="710" cy="522" r="32" fill="#FFFFFF" stroke="#425466" stroke-width="1.5"/>
+  <circle cx="710" cy="522" r="11" fill="#2A8A9B"/>
+  <circle cx="702" cy="448" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="758" cy="420" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="818" cy="436" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="812" cy="518" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="770" cy="508" r="9" fill="#16243A" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M772 455 L783 466 L772 477 L761 466 Z" fill="#F2B84B" stroke="#16243A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text class="t" x="862" y="460">Pouco confiável</text>
+  <text class="t" x="862" y="487">e inválido</text>
+  <text class="d" x="862" y="524">tiros espalhados</text>
+  <text class="d" x="862" y="549">longe do centro</text>
+  <text class="no" x="862" y="584">Cada medida erra</text>
+  <text class="no" x="862" y="610">e a média também</text>
+  <line x1="30" y1="370" x2="1070" y2="370" stroke="#D5E3EA" stroke-width="1.5"/>
+</svg>
