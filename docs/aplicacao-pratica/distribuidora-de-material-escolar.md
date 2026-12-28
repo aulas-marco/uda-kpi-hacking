@@ -4,10 +4,6 @@
 
 Uma empresa tem um painel com 23 indicadores e quase todos estão dentro da meta. No mesmo ano, 52 dos seus 400 clientes deixaram de comprar dela. A direção tem R$ 300 mil para resolver o problema e um relatório mensal que não ajuda a escolher entre as três propostas recebidas.
 
-![Quadro-síntese em três painéis com indicadores que estão na meta, as 52 lojas de 400 que não renovaram e as propostas para investir R$ 300 mil.](../assets/images/quadro-sintese-distribuidora.svg)
-
-*Figura 1 — Quadro-síntese do problema da distribuidora. Fonte: elaboração própria com números fictícios.*
-
 Este texto apresenta o caso, pede uma decisão e depois a desenvolve passo a passo. A empresa é fictícia e todos os números foram criados para a disciplina. A primeira parte contém o problema e pode ser resolvida sem consultar a segunda, que traz a solução comentada. Escreva a sua resposta antes de avançar, mesmo incompleta, porque a comparação dela com a solução ensina mais do que apenas ler a solução.
 
 Ao final, você deve conseguir:
@@ -63,6 +59,12 @@ A direção reservou R$ 300 mil para uma única frente. As propostas são:
 - **Reforçar a central de atendimento:** mais atendentes e um sistema novo.
 
 Cada diretor defende a sua área. O de logística lembra que a pontualidade é o que o cliente mais cobra. O de atendimento mostra que a central recebeu 5.000 contatos para 2.000 pedidos. O do estoque informa que o painel não tem nenhum indicador sobre os itens embarcados e que por isso ninguém falou do assunto.
+
+O quadro-síntese traz quatro dos indicadores que estão na meta, as lojas que não renovaram e as três propostas.
+
+![Quadro-síntese em três painéis com indicadores que estão na meta, as 52 lojas de 400 que não renovaram e as propostas para investir R$ 300 mil.](../assets/images/quadro-sintese-distribuidora.svg)
+
+*Figura 1 — Quadro-síntese do problema da distribuidora. Fonte: elaboração própria com números fictícios.*
 
 ### Os dados que faltavam no painel
 
@@ -138,6 +140,7 @@ Uma loja de material escolar em fevereiro precisa dos cadernos certos no dia cer
 
 O cálculo começa pelas falhas. A soma de 60 e 240 contaria duas vezes os 20 pedidos que tiveram os dois problemas.
 
+- **Sem repetição:** 60 − 20 = 40 pedidos só com atraso, 240 − 20 = 220 só com erro de item e 20 com os dois problemas.
 - **Pedidos com alguma falha:** 60 + 240 − 20 = 280.
 - **Pedidos perfeitos:** 2.000 − 280 = 1.720.
 - **Percentual de pedido perfeito:** 1.720 ÷ 2.000 = 86%.
@@ -158,9 +161,9 @@ A forma mais simples de comparar é calcular o melhor resultado que cada propost
 | Conferência no estoque | Os 240 erros de item | 60 com atraso | 1.940 ÷ 2.000 = 97% |
 | Reforçar a central | Nenhuma falha de entrega | 280 | 86% |
 
-Os 20 pedidos com os dois problemas explicam por que a frota rende apenas dois pontos. Mesmo que cheguem no horário, eles continuam com o item errado.
+Os 20 pedidos com os dois problemas explicam por que a frota rende apenas dois pontos, já que eles continuam com o item errado mesmo quando chegam no horário. O reforço da central não muda o percentual, porque atua depois que a falha aconteceu.
 
-Nenhuma proposta atinge o seu melhor caso e um diretor atento vai dizer que a conferência deixa passar alguns erros. O efeito dessa objeção pode ser calculado com os mesmos dados. Separados sem repetição, são 40 pedidos só com atraso, 220 só com erro e 20 com os dois. Se a conferência eliminar 60% dos erros, sobram:
+Nenhuma proposta atinge o seu melhor caso e um diretor atento vai dizer que a conferência deixa passar alguns erros. O efeito dessa objeção pode ser calculado com os pedidos separados sem repetição no passo 3. Se a conferência eliminar 60% dos erros, sobram:
 
 - 40 pedidos só com atraso.
 - 40% de 220, ou 88 pedidos só com erro.
@@ -206,10 +209,6 @@ A recomendação é investir na conferência do estoque e acompanhar quatro KPIs
 
 Os quatro formam uma cadeia, porque a redução dos erros de separação aumenta o percentual de pedido perfeito. Esse percentual e a solução dos problemas informados à central devem aumentar a renovação dos contratos. O primeiro indicador ainda não existe, porque o caso traz pedidos com erro e não traz itens. Ele começa sem meta e com algumas semanas de medição para formar a linha de base.
 
-![Cadeia que vai dos erros de separação ao pedido perfeito e deste à renovação das lojas, que também depende dos contatos resolvidos. As duas ligações com a renovação estão tracejadas em vermelho.](../assets/images/ap-cadeia-dos-kpis.svg)
-
-*Figura 4 — Cadeia dos KPIs da distribuidora e ligações a verificar. Fonte: elaboração própria.*
-
 O destino dos outros indicadores do painel também faz parte da resposta.
 
 | Indicador atual | Tratamento | Razão |
@@ -243,7 +242,13 @@ O raciocínio inteiro depende da suposição de que as lojas saíram por causa d
 
 A primeira providência é conversar com as 52 lojas que saíram antes de gastar os R$ 300 mil. São poucas ligações e o custo é baixo diante do investimento. Se a maioria citar preço, a conferência continuará sendo uma boa melhoria e deixará de ser a resposta para o objetivo declarado.
 
-A segunda providência é usar os dados que a empresa já tem. A analista pode calcular o pedido perfeito de cada loja no último ano e comparar a renovação entre os grupos, como faz o exercício 1 das atividades de continuação.
+A segunda providência é usar os dados que a empresa já tem. A analista pode calcular o pedido perfeito de cada loja no último ano e comparar a renovação entre os grupos, como faz o exercício 1 da seção “Exercícios de continuação”.
+
+A figura mostra a cadeia dos KPIs do passo 7 e as ligações com a renovação que dependem dessa verificação.
+
+![Cadeia que vai dos erros de separação ao pedido perfeito e deste à renovação das lojas, que também depende dos contatos resolvidos. As duas ligações com a renovação estão tracejadas em vermelho.](../assets/images/ap-cadeia-dos-kpis.svg)
+
+*Figura 4 — Cadeia dos KPIs da distribuidora e ligações a verificar. Fonte: elaboração própria.*
 
 ## Outras respostas aceitáveis
 
