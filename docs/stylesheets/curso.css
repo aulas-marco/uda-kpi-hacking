@@ -509,3 +509,34 @@
   font-weight: 800;
   line-height: 1;
 }
+
+/* ───────── Figuras das aulas ─────────
+   No celular a figura mantém uma largura legível e desliza para o lado. */
+.md-typeset p:has(> img[src*="assets/images/"]) {
+  margin-bottom: 0.4rem;
+  overflow-x: auto;
+}
+
+.md-typeset p > img[src*="assets/images/"] {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+[data-md-color-scheme="default"] .md-typeset p > img[src*="assets/images/"] {
+  border: 1px solid rgba(15, 42, 51, 0.12);
+}
+
+.md-typeset p:has(> img[src*="assets/images/"]) + p {
+  margin-top: 0;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.7rem;
+}
+
+@media (max-width: 44.9375em) {
+  .md-typeset p > img[src*="assets/images/"] {
+    width: 44rem;
+    max-width: none;
+  }
+}
