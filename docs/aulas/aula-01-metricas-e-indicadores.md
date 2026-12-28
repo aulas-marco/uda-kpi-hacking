@@ -155,19 +155,41 @@ A **confiabilidade** trata do erro aleatório. Um indicador confiável produz re
 
 A **validade** trata do desvio sistemático e um indicador é válido quando representa aquilo que afirma representar. As ocorrências registradas pela polícia medem apenas os crimes comunicados, porque muitas vítimas não procuram a delegacia. O número fica sempre abaixo do total de crimes cometidos. Ele também pode subir quando a população passa a confiar mais na polícia e registra crimes que antes não comunicava.
 
-Um indicador pode ser confiável sem ser válido, como a balança que marca sempre dois quilos a mais. Esse é o caso mais difícil de perceber em um painel. O erro aleatório aparece como oscilação e chama atenção. O erro sistemático se repete todo mês com o mesmo sinal, de modo que a regularidade do número leva o leitor a confiar nele.
+O tiro ao alvo é uma comparação conhecida para mostrar os dois conceitos juntos (Trochim, s.d.). O centro do alvo é aquilo que se quer conhecer e cada tiro é uma medida da mesma situação. A distância entre os tiros mostra a confiabilidade e a posição da média deles em relação ao centro mostra a validade.
+
+As duas propriedades formam quatro combinações:
+
+- **Confiável e válido:** os tiros ficam juntos no centro.
+- **Confiável e inválido:** os tiros ficam juntos e longe do centro, porque todos erram para o mesmo lado.
+- **Pouco confiável e válido na média:** os tiros se espalham em volta do centro. Cada um erra para um lado e a média deles cai no centro.
+- **Pouco confiável e inválido:** os tiros se espalham longe do centro e a média também erra.
+
+![Quatro alvos com cinco tiros cada um. No primeiro os tiros estão juntos no centro. No segundo estão juntos e longe do centro. No terceiro estão espalhados e a média cai no centro. No quarto estão espalhados e a média fica longe do centro.](../assets/images/a01-tiro-ao-alvo.svg)
+
+*Figura 3 — As quatro combinações de confiabilidade e validade no tiro ao alvo. Fonte: elaboração própria a partir da comparação descrita por Trochim (s.d.).*
+
+A terceira combinação divide os autores. Trochim (s.d.) considera que ela produz uma estimativa válida para o grupo e avisa que cada medida isolada continua inconsistente. Brown (s.d.) trata a confiabilidade como condição necessária para a validade e considera essa combinação impossível. Este curso usa a expressão "válido na média" para lembrar esse limite. Um indicador assim pode representar bem o conjunto de um ano e enganar quem decide com o valor de um único mês.
+
+A tabela mostra como cada combinação aparece em um painel e que teste ajuda a reconhecê-la.
 
 | Situação | Sinal no painel | Teste possível |
 | --- | --- | --- |
-| Pouco confiável | O valor oscila sem que nada tenha mudado no trabalho | Pedir a duas pessoas que meçam os mesmos casos e comparar |
-| Confiável e inválido | O valor é estável e discorda do que se vê no campo | Procurar uma segunda fonte, de preferência com o cliente do processo |
 | Confiável e válido | O valor é estável e muda quando o trabalho muda | Verificar se ele acompanhou uma mudança conhecida |
+| Confiável e inválido | O valor é estável e discorda do que se vê no campo | Procurar uma segunda fonte, de preferência com o cliente do processo |
+| Pouco confiável e válido na média | O valor oscila sem que nada tenha mudado no trabalho e a média de vários meses concorda com o campo | Pedir a duas pessoas que meçam os mesmos casos e comparar os resultados |
+| Pouco confiável e inválido | O valor oscila sem que nada tenha mudado no trabalho e a média também discorda do campo | Comparar os resultados de duas pessoas e depois comparar a média com uma segunda fonte |
 
-A figura aplica as três situações a balanças que pesam cinco vezes o mesmo objeto. Para a balança pouco confiável, o teste é pedir a duas pessoas que pesem o objeto e comparar os resultados. Para a confiável e inválida, o teste é pesar o objeto em outra balança. Para a confiável e válida, basta acrescentar um peso conhecido e conferir se o resultado aumenta na mesma quantidade.
+A segunda combinação é a mais difícil de perceber em um painel. O erro aleatório aparece como oscilação e chama atenção. O erro sistemático se repete todo mês com o mesmo sinal, de modo que a regularidade do número leva o leitor a confiar nele.
 
-![Três balanças com cinco pesagens do mesmo objeto. Os valores da primeira estão espalhados e os da segunda estão juntos em dois quilos a mais. Os da terceira estão juntos sobre o peso verdadeiro.](../assets/images/a01-confiabilidade-e-validade.svg)
+### Exemplo das balanças
 
-*Figura 3 — Confiabilidade e validade em três balanças. Fonte: elaboração própria.*
+Quatro balanças que pesam cinco vezes o mesmo objeto mostram as combinações com números. A confiável e válida repete o peso certo. A confiável e inválida marca sempre dois quilos a mais. A pouco confiável e válida na média marca valores acima e abaixo do peso certo, que se compensam na média. A pouco confiável e inválida oscila em torno de um valor dois quilos acima do certo.
+
+Para a primeira balança, o teste é acrescentar um peso conhecido e conferir se o resultado aumenta na mesma quantidade. Para a segunda, o teste é pesar o objeto em outra balança. A terceira revela o problema quando a pesagem é repetida e os resultados não coincidem. A quarta exige repetir a pesagem e comparar a média com a de outra balança.
+
+![Quatro balanças com cinco pesagens do mesmo objeto. Na primeira os valores estão juntos sobre o peso verdadeiro. Na segunda estão juntos em dois quilos a mais. Na terceira estão espalhados e a média acerta. Na quarta estão espalhados e a média fica dois quilos acima.](../assets/images/a01-confiabilidade-e-validade.svg)
+
+*Figura 4 — Confiabilidade e validade em quatro balanças. Fonte: elaboração própria com números fictícios.*
 
 ## Um exemplo completo na central de atendimento
 
@@ -187,7 +209,7 @@ A pesquisa com o cliente tem um limite de prazo, porque uma cobrança indevida s
 
 ![Diagrama em duas faixas, em que a primeira mostra a mesma central medida em 75%, 78% e 72% conforme a fonte. A segunda mostra a queda de 67% para 53,6% quando a solução é conferida depois da fatura.](../assets/images/a01-resolucao-no-primeiro-contato.svg)
 
-*Figura 4 — A resolução no primeiro contato vista por três fontes e confirmada depois da fatura. Fonte: elaboração própria com dados de Marr (2012, cap. 55).*
+*Figura 5 — A resolução no primeiro contato vista por três fontes e confirmada depois da fatura. Fonte: elaboração própria com dados de Marr (2012, cap. 55).*
 
 Suponha que o gerente dessa central tenha verba para um único projeto. O registro dos atendentes mostra 78% e o levaria a investir no treinamento de uma equipe que já trabalha bem. A pesquisa feita depois da fatura mostra que os atendentes prometem uma correção que o setor de cobrança não executa. Com essa informação, a verba iria para o setor de cobrança, que é onde o erro acontece.
 
@@ -241,13 +263,13 @@ A analista pode manter o percentual para cobrar as inscrições e acrescentar ou
 - A métrica é uma quantidade com regra de cálculo definida. O indicador é uma métrica usada para representar um aspecto do desempenho, com referência e pergunta.
 - Quase todo indicador é um substituto do que se quer conhecer. Ele é aceitável enquanto se sabe o que deixa de fora.
 - A forma do número depende da decisão. A média, a mediana, a taxa e o número absoluto respondem a perguntas diferentes.
-- Um indicador confiável pode ser inválido. O teste mais útil é procurar uma segunda fonte, de preferência com quem recebe o resultado do trabalho.
+- Um indicador confiável pode ser inválido e um indicador pouco confiável pode acertar apenas na média. O teste mais útil é procurar uma segunda fonte, de preferência com quem recebe o resultado do trabalho.
 
 O quadro-síntese reúne os conceitos da aula e usa como exemplo os pedidos entregues pela distribuidora, que foram definidos na seção “Definição operacional”.
 
 ![Quadro-síntese em três painéis, em que o primeiro define os pedidos entregues no mês por uma distribuidora fictícia. O segundo mostra como os 2.000 pedidos se tornam um indicador. O terceiro define validade e confiabilidade.](../assets/images/quadro-sintese-metricas-e-indicadores.svg)
 
-*Figura 5 — Quadro-síntese da aula de métricas e indicadores. Fonte: elaboração própria.*
+*Figura 6 — Quadro-síntese da aula de métricas e indicadores. Fonte: elaboração própria.*
 
 A aula seguinte trata dos KPIs. Ela parte de um indicador já bem definido e examina para que pessoa e para que decisão ele é importante a ponto de merecer atenção especial.
 
@@ -266,6 +288,8 @@ Austin, R. D. (1996). *Measuring and managing performance in organizations*. Dor
 
 Bourne, M., & Bourne, P. (2011). *Handbook of corporate performance management*. Wiley.
 
+Brown, J. (s.d.). Measurement. In *Industrial/organizational psychology*. Texas Wesleyan University. https://txwes.pressbooks.pub/iopsychologytxwes/chapter/2-4-measurement/
+
 Croll, A., & Yoskovitz, B. (2013). *Lean analytics: Use data to build a better startup faster*. O'Reilly Media.
 
 Gray, D., Micheli, P., & Pavlov, A. (2015). *Measurement madness: Recognizing and avoiding the pitfalls of performance measurement*. Wiley.
@@ -275,3 +299,5 @@ Marr, B. (2012). *Key performance indicators (KPI)*. Pearson.
 Ministério do Planejamento, Desenvolvimento e Gestão. (2018). *Guia metodológico para indicadores PPA 2016-2019: Orientações básicas aplicadas à metodologia do Plano Plurianual* (3ª ed.). https://www.gov.br/economia/pt-br/assuntos/planejamento-e-orcamento/plano-plurianual-ppa/arquivos/ppas-anteriores/ppa-2016-2019/guia_indicadores_ppa.pdf
 
 Poister, T. H., Aristigueta, M. P., & Hall, J. L. (2015). *Managing and measuring performance in public and nonprofit organizations: An integrated approach* (2nd ed.). Jossey-Bass.
+
+Trochim, W. M. K. (s.d.). Reliability & validity. In *The research methods knowledge base*. Conjointly. https://conjointly.com/kb/reliability-and-validity/
