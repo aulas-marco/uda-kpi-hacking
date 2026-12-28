@@ -8,6 +8,9 @@ Citada em [Aula 1](../aulas/aula-01-metricas-e-indicadores.md), [Aula 2](../aula
 Bourne, M., & Bourne, P. (2011). *Handbook of corporate performance management*. Wiley.  
 Citada em [Aula 1](../aulas/aula-01-metricas-e-indicadores.md), [Aula 3](../aulas/aula-03-eficiencia-eficacia-e-efetividade.md), [Aula 4](../aulas/aula-04-metas-e-parametros-de-referencia.md), [Aula 5](../aulas/aula-05-alinhamento-entre-kpi-e-objetivo-estrategico.md), [Aula 6](../aulas/aula-06-criterios-para-selecao-de-indicadores.md).
 
+Brown, J. (s.d.). Measurement. In *Industrial/organizational psychology*. Texas Wesleyan University. https://txwes.pressbooks.pub/iopsychologytxwes/chapter/2-4-measurement/  
+Citada em [Aula 1](../aulas/aula-01-metricas-e-indicadores.md).
+
 Bullen, C. V., & Rockart, J. F. (1981). *A primer on critical success factors* (CISR Working Paper No. 69). Massachusetts Institute of Technology, Sloan School of Management, Center for Information Systems Research. https://dspace.mit.edu/bitstream/handle/1721.1/1988/SWP-1220-08368993-CISR069.pdf  
 Citada em [Aula 2](../aulas/aula-02-kpis.md).
 
@@ -46,3 +49,6 @@ Citada em [Aula 1](../aulas/aula-01-metricas-e-indicadores.md), [Aula 3](../aula
 
 Spitzer, D. R. (2007). *Transforming performance measurement: Rethinking the way we measure and drive organizational success*. AMACOM.  
 Citada em [Aula 3](../aulas/aula-03-eficiencia-eficacia-e-efetividade.md).
+
+Trochim, W. M. K. (s.d.). Reliability & validity. In *The research methods knowledge base*. Conjointly. https://conjointly.com/kb/reliability-and-validity/  
+Citada em [Aula 1](../aulas/aula-01-metricas-e-indicadores.md).
