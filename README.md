@@ -8,10 +8,12 @@ O conteúdo está em Markdown e o site é construído com o [Zensical](https://z
 
 | Caminho | Conteúdo |
 | --- | --- |
-| `docs/index.md` | Página inicial, com o banner e os cartões definidos no início do arquivo |
+| `docs/index.md` | Página inicial com o banner e os cartões definidos no início do arquivo |
 | `docs/aulas/` | As seis aulas, uma por arquivo |
-| `docs/aplicacao-pratica/` | O caso da distribuidora de material escolar, com a solução comentada |
-| `docs/referencia/bibliografia.md` | Obras citadas, com as páginas em que cada uma aparece |
+| `docs/aplicacao-pratica/` | O caso da distribuidora de material escolar com a solução comentada |
+| `docs/referencia/bibliografia.md` | Obras citadas e páginas em que cada uma aparece |
+| `docs/assets/images/` | Diagramas e quadros-síntese das aulas em SVG |
+| `figuras/quadros-sintese.md` | Registro dos quadros-síntese e da página de cada um |
 | `docs/stylesheets/curso.css` | Cores, tipografia, banner e cartões |
 | `overrides/` | Modelos da página inicial e da página de erro |
 | `mkdocs.yml` | Configuração do site e navegação |
