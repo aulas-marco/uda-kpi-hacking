@@ -4,18 +4,14 @@
 
 Uma agência pública de emprego dos Estados Unidos avaliava os seus entrevistadores pelo número de entrevistas realizadas. A chefia percebeu que havia muitas entrevistas e poucas colocações. Por isso trocou a medida única por oito indicadores. O sociólogo Peter Blau estudou o caso e observou que os supervisores acharam difícil acompanhar o novo conjunto e voltaram a olhar umas poucas medidas escolhidas por conta própria (como citado em Austin, 1996, cap. 2).
 
-![Quadro-síntese em três painéis, em que o primeiro traz as perguntas da definição de KPI e o segundo mostra o retorno sobre o capital conforme o leitor. O terceiro compara a definição de Parmenter com a do curso.](../assets/images/quadro-sintese-kpis.svg)
-
-*Figura 1 — Quadro-síntese da aula de KPIs. Fonte: elaboração própria.*
-
 A situação se repete em qualquer painel com dezenas de números, porque a atenção das pessoas é limitada e alguma seleção sempre acontece. Se a organização não declara o que é mais importante, cada gestor decide sozinho e não avisa os outros. O conceito de KPI, sigla de *key performance indicator* ou indicador-chave de desempenho, existe para tornar essa escolha explícita e aberta à discussão.
 
 Ao final da leitura, você deve conseguir:
 
 - Explicar o que torna um indicador um KPI.
 - Comparar a definição do curso com a de David Parmenter.
-- Reconhecer indicadores comuns em diferentes domínios de gestão.
 - Dizer para quem, em que prazo e para qual decisão um indicador é importante.
+- Reconhecer indicadores comuns em diferentes domínios de gestão.
 
 O texto pode ser lido separadamente das outras aulas. Os casos sem fonte citada são fictícios e foram criados para o curso.
 
@@ -52,7 +48,7 @@ O exemplo principal dele é o de uma companhia aérea. Parmenter conta que um di
 
 ### Exclusão das medidas financeiras
 
-A primeira regra contraria a prática das empresas, em que retorno sobre o capital, margem e receita costumam aparecer como KPIs. Parmenter afirma que nenhum deles é KPI e apresenta os argumentos a seguir.
+A primeira regra contraria a prática das empresas, em que retorno sobre o capital, margem e receita costumam aparecer como KPIs. O retorno sobre o capital divide o lucro pelo dinheiro investido no negócio e o seu cálculo aparece mais adiante nesta aula. Parmenter afirma que nenhum deles é KPI e apresenta os argumentos a seguir.
 
 **O valor em moeda já é um resultado.** Quando uma medida é expressa em moeda, alguém já converteu em dinheiro uma série de acontecimentos anteriores. A venda de ontem é a consequência de visitas, propostas e prazos cumpridos em dias diferentes. Para ele, o KPI é o acontecimento que gerou o valor, como o número de visitas aos clientes mais importantes.
 
@@ -123,7 +119,7 @@ Cada um desses indicadores pode ser um KPI para a pessoa que toma a decisão cor
 
 ### Retorno sobre o capital empregado
 
-O indicador é conhecido pela sigla ROCE e divide o lucro antes de juros e impostos pelo capital empregado no negócio. Uma fábrica fictícia lucra R$ 2 milhões por ano com R$ 10 milhões em máquinas e instalações. O retorno é 2 ÷ 10 = 20%.
+O indicador é conhecido pela sigla ROCE e divide o lucro antes de juros e impostos pelo capital empregado no negócio. Uma fábrica fictícia que não pertence ao grupo do exemplo anterior lucra R$ 2 milhões por ano com R$ 10 milhões em máquinas e instalações. O retorno é 2 ÷ 10 = 20%.
 
 O primeiro cuidado de leitura é com a depreciação, que reduz todos os anos o valor contábil das máquinas. Se depois de alguns anos elas estiverem registradas por R$ 5 milhões e o lucro continuar em R$ 2 milhões, o retorno passa a 2 ÷ 5 = 40%. O indicador dobrou sem que a fábrica tenha melhorado em nada. Ao lado de uma unidade recém-equipada, ela parecerá muito superior por estar com equipamento velho.
 
@@ -131,7 +127,7 @@ O segundo cuidado é com a meta. Suponha uma empresa que capta dinheiro a 10% ao
 
 ![Diagrama em duas faixas. Na primeira o retorno vai de 20% a 40% porque o capital registrado cai pela metade. Na segunda o retorno cai de 30% para 28,3% com um projeto que rende R$ 200 mil a mais por ano.](../assets/images/a02-retorno-sobre-o-capital.svg)
 
-*Figura 2 — Cuidados na leitura do retorno sobre o capital empregado. Fonte: elaboração própria com números fictícios e os cuidados registrados por Marr (2012, cap. 10).*
+*Figura 1 — Cuidados na leitura do retorno sobre o capital empregado. Fonte: elaboração própria com números fictícios e os cuidados registrados por Marr (2012, cap. 10).*
 
 ### Net Promoter Score
 
@@ -141,7 +137,7 @@ Uma empresa ouviu 1.000 clientes e encontrou 500 promotores, 300 neutros e 200 d
 
 ![Escala de 0 a 10 com detratores, neutros e promotores e duas barras de mil clientes que chegam ao mesmo NPS de 30 com distribuições diferentes.](../assets/images/a02-nps-mesma-nota.svg)
 
-*Figura 3 — A mesma nota com distribuições diferentes. Fonte: elaboração própria com números fictícios.*
+*Figura 2 — A mesma nota com distribuições diferentes. Fonte: elaboração própria com números fictícios.*
 
 ### Taxa de conversão
 
@@ -153,11 +149,11 @@ A taxa divide o número de pessoas que concluíram uma etapa pelo número das qu
 | Do carrinho à compra | 2.300 ÷ 3.000 | 76,7% |
 | Da visita à compra | 2.300 ÷ 20.000 | 11,5% |
 
-As três taxas são corretas e descrevem trechos diferentes. Um relatório que diga apenas "nossa conversão é de 76,7%" precisa informar qual foi a base. O número por trecho também orienta a ação, porque quase toda a perda desse caso ocorre antes do carrinho e uma reforma da página de pagamento traria pouco ganho.
+As três taxas são corretas e descrevem trechos diferentes. Um relatório que diga apenas "nossa conversão é de 76,7%" precisa informar qual foi a base. Uma reforma da página de pagamento traria pouco ganho nesse caso, porque 17.000 visitas saíram antes do carrinho e apenas 700 saíram depois dele.
 
 ![Três barras proporcionais com 20.000 visitas, 3.000 carrinhos e 2.300 compras. Abaixo aparecem as taxas de 15%, 76,7% e 11,5% com a base de cada uma.](../assets/images/a02-conversao-por-trecho.svg)
 
-*Figura 4 — A conversão por trecho mostra onde está a perda. Fonte: elaboração própria com dados de Marr (2012, cap. 31).*
+*Figura 3 — A conversão por trecho mostra onde está a perda. Fonte: elaboração própria com dados de Marr (2012, cap. 31).*
 
 ### Entrega completa e no prazo
 
@@ -239,6 +235,12 @@ Quando a frase não se completa, o indicador pode ser um KPI de outra pessoa ou 
 - Parmenter reserva o termo para medidas não financeiras, frequentes e atribuíveis a uma equipe. Ele exclui as financeiras porque elas já são resultado, somam várias equipes e chegam tarde. Elas também não indicam a ação a tomar.
 - O curso define KPI pela decisão que ele altera. Um indicador financeiro pode ser KPI para um conselho e contexto para um supervisor.
 - Todo KPI comum tem um cuidado de leitura. O retorno sobe com a depreciação e o NPS esconde a distribuição. A conversão depende da base e a entrega depende do ponto de medição. A rotatividade mistura saídas de naturezas diferentes.
+
+O quadro-síntese traz as perguntas da definição, o exemplo do grupo industrial com três fábricas e a comparação entre Parmenter e o curso.
+
+![Quadro-síntese em três painéis, em que o primeiro traz as perguntas da definição de KPI e o segundo mostra o retorno sobre o capital conforme o leitor. O terceiro compara a definição de Parmenter com a do curso.](../assets/images/quadro-sintese-kpis.svg)
+
+*Figura 4 — Quadro-síntese da aula de KPIs. Fonte: elaboração própria.*
 
 A aula seguinte trata de eficiência, eficácia e efetividade. Ela mostra que parte do trabalho cada indicador mede e por que todos os indicadores de um painel podem estar dentro da meta sem que nada mude para quem recebe o serviço.
 

@@ -4,17 +4,13 @@
 
 A direção de uma rede de lanchonetes queria aumentar a satisfação dos clientes e o lucro das lojas. Ela estava segura de que a rotatividade dos funcionários era a causa do problema e investiu bastante dinheiro para reduzi-la. Pesquisadores de Stanford acompanharam o caso e encontraram lojas com alta rotatividade, clientes satisfeitos e bom resultado ao lado de lojas com baixa rotatividade e resultado fraco. A diferença entre elas vinha da rotatividade dos gerentes (Niven, 2014, cap. 6).
 
-![Quadro-síntese em três painéis, em que o primeiro mostra a estratégia como cadeia de suposições. O segundo mostra o mapa construído pela pergunta como e testado pela pergunta por que. O terceiro traz as perguntas para examinar uma ligação.](../assets/images/quadro-sintese-alinhamento.svg)
-
-*Figura 1 — Quadro-síntese da aula de alinhamento entre KPI e objetivo estratégico. Fonte: elaboração própria.*
-
 O indicador escolhido pela direção não tinha defeito de cálculo. Ele era fácil de obter, tinha um responsável e podia receber uma meta. A falha estava na ligação entre ele e o objetivo, que todos deram como certa. Uma empresa nessa situação pode atingir a meta todos os meses e se afastar cada vez mais do que pretendia.
 
 Ao final da leitura, você deve conseguir:
 
+- Testar a ligação entre um indicador e um objetivo.
 - Explicar a estratégia como uma hipótese.
 - Desenhar um mapa que ligue um indicador a um objetivo.
-- Testar cada ligação desse mapa.
 - Usar os termos antecedente e resultante de forma correta.
 - Identificar o efeito de um indicador sobre outras áreas.
 
@@ -22,25 +18,9 @@ O texto pode ser lido separadamente das outras aulas. Os casos sem fonte citada 
 
 Neste curso, KPI é o indicador cuja variação altera uma decisão importante para um objetivo declarado, em um nível de gestão e em um horizonte definidos. A aula trata da parte da definição que fala em objetivo declarado.
 
-## Objetivos da especialidade e objetivos do negócio
+## Teste de uma ligação
 
-Em *The Practice of Management*, de 1954, Peter Drucker conta a história de três cortadores de pedra a quem perguntaram o que faziam. O primeiro respondeu que ganhava a vida e o segundo respondeu que fazia o melhor corte de pedra do país. O terceiro respondeu que construía uma catedral (como citado em Niven & Lamorte, 2016, cap. 1).
-
-Drucker se preocupava com a resposta do segundo cortador, que era competente e avaliava o próprio trabalho pelos critérios da profissão. Ele via o mesmo risco nas empresas, que passariam a depender de um número crescente de especialistas. Cada um deles poderia ter um desempenho excelente segundo a sua especialidade e sem relação com o resultado da organização.
-
-A proposta dele foi a administração por objetivos, em que os objetivos de cada gestor derivam das metas do negócio. Os objetivos também deveriam registrar a contribuição que a unidade deve às outras e a que espera receber delas. Segundo Niven e Lamorte, muitas empresas adotaram apenas a forma e passaram a impor objetivos anuais de cima para baixo. Boa parte do que se chama hoje de alinhamento repete essa simplificação quando coloca cada indicador embaixo de um objetivo em uma planilha e considera o trabalho feito.
-
-## Estratégia como hipótese
-
-Niven (2014, cap. 1) propõe entender a estratégia como uma hipótese. Ela é a melhor suposição da organização sobre o caminho a seguir diante do que ela sabe. Essa ideia torna o alinhamento mais exigente, porque um conjunto de indicadores está alinhado quando expressa uma cadeia de suposições em que cada passo deveria causar o seguinte.
-
-Em uma cadeia comum, o treinamento da equipe torna o atendimento mais rápido, a rapidez faz o cliente permanecer mais tempo e a permanência aumenta a receita. Cada uma dessas três ligações pode estar errada. O treinamento pode ser ruim e a permanência pode vir de descontos que consomem a receita. O cliente também pode se importar mais com o preço do que com a rapidez do atendimento.
-
-Uma hipótese precisa ser verificada. Niven cita um estudo com 157 empresas em que apenas 23% construíam e testavam com regularidade modelos de causa e efeito. Nessas empresas, o retorno sobre os ativos era 2,95% maior e o retorno sobre o patrimônio era 5,14% maior. O dado precisa ser lido com o mesmo cuidado que o estudo recomenda. A associação não prova que testar a cadeia aumenta o retorno, porque empresas mais bem administradas podem fazer as duas coisas.
-
-### Teste de uma ligação
-
-A verificação pode começar com uma tabela pequena. Os números a seguir são fictícios e inspirados no caso das lanchonetes. A rede compara oito lojas pela rotatividade anual da equipe, pelo número de trocas de gerente em dois anos e pela satisfação dos clientes em uma escala até 100.
+A ligação que a direção da rede de lanchonetes deu como certa pode ser verificada com uma tabela pequena. Os números a seguir são fictícios e inspirados no caso. A rede compara oito lojas pela rotatividade anual da equipe, pelo número de trocas de gerente em dois anos e pela satisfação dos clientes em uma escala até 100.
 
 | Loja | Rotatividade da equipe | Trocas de gerente | Satisfação |
 | --- | --- | --- | --- |
@@ -61,7 +41,7 @@ A tabela sugere investir na permanência dos gerentes. Ela não basta para prova
 
 ![Dois gráficos com as mesmas oito lojas. As médias são 78,8 e 78,3 quando elas são separadas pela rotatividade da equipe. São 86,5 e 70,5 quando elas são separadas pela troca de gerente.](../assets/images/a05-teste-da-ligacao.svg)
 
-*Figura 2 — Satisfação das oito lojas pela rotatividade da equipe e pela troca de gerente. Fonte: elaboração própria com números fictícios inspirados no caso de Niven (2014, cap. 6).*
+*Figura 1 — Satisfação das oito lojas pela rotatividade da equipe e pela troca de gerente. Fonte: elaboração própria com números fictícios inspirados no caso de Niven (2014, cap. 6).*
 
 O exame de qualquer ligação inclui as perguntas a seguir:
 
@@ -69,9 +49,25 @@ O exame de qualquer ligação inclui as perguntas a seguir:
 2. A mudança poderia ter vindo de outra causa que afeta os dois?
 3. Existe algum caso em que o primeiro melhorou e o segundo piorou?
 
+## Objetivos da especialidade e objetivos do negócio
+
+Em *The Practice of Management*, de 1954, Peter Drucker conta a história de três cortadores de pedra a quem perguntaram o que faziam. O primeiro respondeu que ganhava a vida e o segundo respondeu que fazia o melhor corte de pedra do país. O terceiro respondeu que construía uma catedral (como citado em Niven & Lamorte, 2016, cap. 1).
+
+Drucker se preocupava com a resposta do segundo cortador, que era competente e avaliava o próprio trabalho pelos critérios da profissão. Ele via o mesmo risco nas empresas, que passariam a depender de um número crescente de especialistas. Cada um deles poderia ter um desempenho excelente segundo a sua especialidade e sem relação com o resultado da organização.
+
+A proposta dele foi a administração por objetivos, em que os objetivos de cada gestor derivam das metas do negócio. Os objetivos também deveriam registrar a contribuição que a unidade deve às outras e a que espera receber delas. Segundo Niven e Lamorte, muitas empresas adotaram apenas a forma e passaram a impor objetivos anuais de cima para baixo. Boa parte do que se chama hoje de alinhamento repete essa simplificação quando coloca cada indicador embaixo de um objetivo em uma planilha e considera o trabalho feito.
+
+## Estratégia como hipótese
+
+Niven (2014, cap. 1) propõe entender a estratégia como uma hipótese. Ela é a melhor suposição da organização sobre o caminho a seguir diante do que ela sabe. Essa ideia torna o alinhamento mais exigente, porque um conjunto de indicadores está alinhado quando expressa uma cadeia de suposições em que cada passo deveria causar o seguinte.
+
+Em uma cadeia comum, o treinamento da equipe torna o atendimento mais rápido, a rapidez faz o cliente permanecer mais tempo e a permanência aumenta a receita. Cada uma dessas três ligações pode estar errada. O treinamento pode ser ruim e a permanência pode vir de descontos que consomem a receita. O cliente também pode se importar mais com o preço do que com a rapidez do atendimento.
+
+Uma hipótese precisa ser verificada e as três perguntas da seção “Teste de uma ligação” servem para cada passo da cadeia. Niven cita um estudo com 157 empresas em que apenas 23% construíam e testavam com regularidade modelos de causa e efeito. Nessas empresas, o retorno sobre os ativos era 2,95% maior e o retorno sobre o patrimônio era 5,14% maior. O dado precisa ser lido com o mesmo cuidado que o estudo recomenda. A associação não prova que testar a cadeia aumenta o retorno, porque empresas mais bem administradas podem fazer as duas coisas.
+
 ## Mapa de sucesso
 
-A técnica mais simples para desenhar a cadeia é o mapa de sucesso, descrito por Bourne e Bourne (2011, cap. 2). O desenho começa pelo objetivo principal, que fica no alto. A partir dele pergunta-se **como** o objetivo será alcançado e as respostas formam o nível seguinte até chegar a ações concretas. Em seguida se percorre o mapa de baixo para cima perguntando **por que** cada item está ali.
+A técnica mais simples para desenhar a cadeia é o mapa de sucesso, descrito por Bourne e Bourne (2011, cap. 2). O desenho começa pelo objetivo principal, que fica no alto. A partir dele pergunta-se **como** o objetivo será alcançado. As respostas são as condições para alcançá-lo e a mesma pergunta se repete em cada nível até chegar a ações concretas. Em seguida se percorre o mapa de baixo para cima perguntando **por que** cada item está ali.
 
 O teste do mapa está na pergunta "por que", como mostra o caso de um atacadista britânico de materiais de construção. A diretoria decidiu vender mais e controlar custos para aumentar a rentabilidade. O aumento das vendas viria da ampliação das compras dos clientes atuais e da conquista de clientes novos.
 
@@ -96,7 +92,7 @@ Sem essa conversa, a empresa teria criado um KPI de novos clientes com definiç�
 
 ![Árvore com o objetivo de aumentar a rentabilidade e os ramos vender mais e controlar os custos. O ramo de clientes novos aparece cortado em vermelho depois da pergunta por que.](../assets/images/a05-mapa-de-sucesso.svg)
 
-*Figura 3 — Mapa de sucesso do atacadista antes e depois da pergunta “por que”. Fonte: elaboração própria a partir de Bourne e Bourne (2011, cap. 2).*
+*Figura 2 — Mapa de sucesso do atacadista antes e depois da pergunta “por que”. Fonte: elaboração própria a partir de Bourne e Bourne (2011, cap. 2).*
 
 ### Objetivo mal formulado
 
@@ -122,7 +118,7 @@ Parmenter (2020, cap. 1) recusa a classificação. Quando ele pergunta às suas 
 
 O exemplo de Parmenter permite uma solução melhor. O atraso é resultado do que aconteceu em solo, como a demora na limpeza ou no abastecimento, ao mesmo tempo que antecede a insatisfação de quem perderá a conexão. Croll e Yoskovitz trazem um caso equivalente. As vendas fechadas no trimestre são resultado para a equipe comercial e antecedente para quem projeta o caixa.
 
-A classificação se aplica à relação entre dois indicadores dentro de uma cadeia. A frase que diz apenas que um número "é antecedente" está incompleta, porque falta informar de que resultado ele é antecedente e com que prazo.
+A classificação se aplica à relação entre dois indicadores dentro de uma cadeia. A frase que diz apenas que um número "é antecedente" está incompleta, porque falta informar de que resultado ele é antecedente e com que prazo. A tabela registra essas informações para os indicadores de uma fábrica fictícia, em que cada linha é resultado da anterior e antecedente da seguinte.
 
 | Indicador | É resultado de | É antecedente de |
 | --- | --- | --- |
@@ -133,17 +129,19 @@ A classificação se aplica à relação entre dois indicadores dentro de uma ca
 
 ![Cadeia de cinco indicadores que vai da manutenção preventiva à queda de receita e traz os prazos entre eles. Os pedidos atrasados estão em destaque como resultado dos anteriores e antecedente dos seguintes.](../assets/images/a05-antecedente-e-resultante.svg)
 
-*Figura 4 — Posição de antecedente e de resultante na cadeia. Fonte: elaboração própria.*
+*Figura 3 — Posição de antecedente e de resultante na cadeia. Fonte: elaboração própria.*
 
 Um bom painel combina um antecedente e um resultante da mesma ligação. O gestor que acompanha apenas os resultantes descobre o problema tarde e aquele que acompanha apenas os antecedentes pode manter durante anos uma ação que nunca produziu o efeito esperado.
 
 ## Desdobramento para as áreas
 
-Um objetivo da empresa precisa chegar às áreas. A forma mais comum é dividir a meta de cima e distribuir as partes. O método funciona para grandezas que se somam, como receita ou volume. Ele falha quando o objetivo depende da combinação do trabalho de várias áreas. Uma empresa que quer reduzir a perda de clientes de 10% para 8% e entrega meio ponto a cada uma de quatro diretorias deixa todas sem saber o que fazer.
+Um objetivo da empresa precisa chegar às áreas. A forma mais comum é dividir a meta de cima e distribuir as partes. O método funciona para grandezas que se somam, como receita ou volume. Quando o objetivo depende da combinação do trabalho de várias áreas, a divisão falha porque nenhuma área controla a parte que recebeu.
 
 Parmenter (2020, cap. 8) critica a multiplicação de medidas departamentais sem sentido que costuma acontecer nesse ponto. Elas são criadas para que todos tenham algo a preencher. Niven e Lamorte (2016, cap. 4) propõem que cada equipe leia o objetivo do nível acima e escreva objetivos próprios que mostrem como ela o influencia. A ligação é propositalmente frouxa, porque quem conhece o trabalho sabe melhor onde pode ajudar.
 
 O exemplo deles é o de uma empresa que elegeu a retenção de clientes como prioridade. A expectativa geral era de que o assunto ficasse com a equipe de atendimento. As outras áreas descobriram que também tinham contribuições próprias a fazer. A equipe de *marketing* deu nova atenção aos clientes atuais em seus eventos. A de produto passou a perguntar como cada funcionalidade ajudaria a manter clientes antes de aprová-la.
+
+Uma empresa fictícia que quer reduzir a perda de clientes de 10% para 8% e entrega meio ponto a cada uma de quatro diretorias deixa todas sem saber o que fazer. A tabela mostra essa divisão ao lado do que cada área poderia propor pelo método de Niven e Lamorte.
 
 | Área | Desdobramento por divisão | Desdobramento por contribuição |
 | --- | --- | --- |
@@ -190,13 +188,13 @@ Na leitura de baixo para cima, cada ligação recebe a pergunta "por que". Para 
 
 A velocidade responde por 120 cancelamentos. Mesmo que todos fossem evitados, a perda cairia de 2.400 para 2.280, que são 11,4% dos assinantes. Até nesse melhor caso, o KPI proposto deixaria a empresa longe dos 9%. As quedas e os defeitos respondem por 1.080 cancelamentos, dos quais bastaria evitar cerca de 600 para chegar aos 9%.
 
-O mapa revisto fica com dois KPIs. O gerente de rede acompanha toda semana o número de assinantes com três ou mais quedas em sete dias. A coordenação de campo acompanha o percentual de defeitos resolvidos na primeira visita. A direção verifica a cadeia pela perda mensal de assinantes por motivo. A suposição mais fraca foi escrita ao lado do desenho. A equipe supõe que o motivo informado no cancelamento é o verdadeiro, embora alguns clientes possam alegar defeito para evitar a oferta de desconto do atendente.
+A equipe escolhe dois KPIs. O gerente de rede acompanha toda semana o número de assinantes com três ou mais quedas em sete dias. A coordenação de campo acompanha o percentual de defeitos resolvidos na primeira visita. A direção verifica a cadeia pela perda mensal de assinantes por motivo. A suposição mais fraca foi escrita ao lado do desenho. A equipe supõe que o motivo informado no cancelamento é o verdadeiro, embora alguns clientes possam alegar defeito para evitar a oferta de desconto do atendente.
 
 Falta examinar o efeito sobre as áreas vizinhas. Se a coordenação de campo for cobrada pela solução na primeira visita, os técnicos vão demorar mais em cada casa e a fila de visitas pode crescer. O tempo de espera pela visita entra no painel dela junto com o KPI para mostrar se isso está acontecendo.
 
 ![Barras com os motivos de 2.400 cancelamentos e uma linha em 600. Abaixo aparecem a comparação entre velocidade da rede e quedas de conexão e os KPIs escolhidos com a espera pela visita ao lado.](../assets/images/a05-operadora-de-internet.svg)
 
-*Figura 5 — Motivos de cancelamento e escolha dos KPIs da operadora. Fonte: elaboração própria com números fictícios.*
+*Figura 4 — Motivos de cancelamento e escolha dos KPIs da operadora. Fonte: elaboração própria com números fictícios.*
 
 ## Aplicação ao seu trabalho
 
@@ -215,7 +213,7 @@ Escolha um indicador importante da sua área e faça o percurso abaixo por escri
 | 2 | | | | |
 | 3 | | | | |
 
-Se você não conseguir chegar ao objetivo em até quatro respostas, o indicador pode servir a outro objetivo, que precisa ser declarado. Ele também pode ter perdido a função quando a estratégia mudou, como ocorreu com o número de participantes por curso na empresa de treinamento.
+Se você não conseguir chegar ao objetivo em até quatro respostas, o indicador pode servir a outro objetivo, que precisa ser declarado. Ele também pode ter perdido a função quando a estratégia mudou.
 
 ## Exercícios
 
@@ -253,6 +251,12 @@ Se você não conseguir chegar ao objetivo em até quatro respostas, o indicador
 - Antecedente e resultante descrevem a posição de um indicador em relação a outro na mesma cadeia.
 - O desdobramento por contribuição pede que cada área declare como influencia o objetivo e que efeito causa nas vizinhas.
 - Um objetivo mal formulado permite que o indicador defina na prática a estratégia.
+
+O quadro-síntese reúne a cadeia de suposições, o mapa do atacadista depois da revisão e as perguntas para testar cada ligação.
+
+![Quadro-síntese em três painéis, em que o primeiro mostra a estratégia como cadeia de suposições. O segundo mostra o mapa construído pela pergunta como e testado pela pergunta por que. O terceiro traz as perguntas para examinar uma ligação.](../assets/images/quadro-sintese-alinhamento.svg)
+
+*Figura 5 — Quadro-síntese da aula de alinhamento entre KPI e objetivo estratégico. Fonte: elaboração própria.*
 
 A aula seguinte trata dos critérios para seleção. O mapa costuma gerar vários candidatos a KPI para o mesmo objetivo, de modo que é preciso ter um modo de escolher entre eles.
 

@@ -4,18 +4,14 @@
 
 Uma empresa entrega 65% dos pedidos no prazo. Quem precisa dizer se o resultado é bom não consegue responder sem outra informação. No exemplo de Niven (2014, cap. 6), o padrão do setor é 80% e os principais concorrentes estão pouco abaixo disso. A comparação mostra à empresa o atraso em que está e permite discutir uma meta, que no exemplo do autor é de 85% para o ano seguinte.
 
-![Quadro-síntese em três painéis com a linha de base de 65%, o parâmetro de referência de 80% e a meta de 85%. Cada painel traz a pergunta correspondente e indica se o valor é um fato ou uma escolha.](../assets/images/quadro-sintese-metas-e-parametros.svg)
-
-*Figura 1 — Quadro-síntese da aula de metas e parâmetros de referência. Fonte: elaboração própria com o exemplo de Niven (2014, cap. 6).*
-
 O valor de 65% descreve a situação atual, o de 80% descreve a situação de outros e o de 85% expressa uma escolha. Muitas metas ruins resultam da confusão entre eles. Um caso comum é o da média do setor adotada como meta sem que ninguém pergunte se ela é possível ou suficiente.
 
 Ao final da leitura, você deve conseguir:
 
 - Diferenciar linha de base, parâmetro de referência e meta.
 - Calcular se um resultado mudou de fato.
-- Escolher um parâmetro comparável.
 - Definir uma meta com três valores.
+- Escolher um parâmetro comparável.
 - Reconhecer as regras de cálculo que estimulam as pessoas a contornar a meta.
 
 O texto pode ser lido separadamente das outras aulas. Os casos sem fonte citada são fictícios e foram criados para o curso.
@@ -34,7 +30,7 @@ A linha de base e o parâmetro descrevem fatos e podem ser conferidos. A meta é
 
 Todo processo varia. Um hospital não atende exatamente o mesmo número de pessoas todos os dias e uma transportadora não entrega sempre a mesma proporção de pedidos no prazo. Quem ignora essa variação comemora altas e cobra explicações de baixas que nada significam.
 
-Os doze últimos meses de uma transportadora fictícia tiveram os seguintes percentuais de entregas no prazo:
+O exemplo a seguir trata de outra empresa. Os doze últimos meses de uma transportadora fictícia tiveram os seguintes percentuais de entregas no prazo:
 
 84, 86, 85, 83, 87, 85, 86, 84, 85, 86, 83, 86
 
@@ -49,11 +45,11 @@ A média dessas onze diferenças é 22 ÷ 11 = 2. Os limites da variação comum
 
 Os doze meses estão dentro dos limites. A diferença entre 83% e 87% faz parte do funcionamento normal do processo e a reunião para explicar o quarto mês teria produzido uma história sem fundamento. A linha de base da transportadora é uma faixa de aproximadamente 80% a 90%, centrada em 85%.
 
+O cálculo também informa o que esperar de uma meta. Uma meta mensal de 87% será atingida algumas vezes por acaso sem melhoria alguma. Uma meta de 95% está fora do alcance do processo como ele é hoje e só será cumprida se algo mudar no trabalho ou no modo de contar. Bourne e Bourne (2011, cap. 6) recomendam estudar o desempenho ao longo do tempo com esse tipo de técnica antes de fixar qualquer valor.
+
 ![Gráfico de controle com doze meses entre 83% e 87% e média de 85%. Os limites são 79,7% e 90,3%. A meta de 87% fica dentro da faixa e a de 95% fica acima dela.](../assets/images/a04-variacao-comum.svg)
 
-*Figura 2 — Faixa de variação comum da transportadora e metas de 87% e 95%. Fonte: elaboração própria com números fictícios.*
-
-O cálculo também informa o que esperar de uma meta. Uma meta mensal de 87% será atingida algumas vezes por acaso sem melhoria alguma. Uma meta de 95% está fora do alcance do processo como ele é hoje e só será cumprida se algo mudar no trabalho ou no modo de contar. Bourne e Bourne (2011, cap. 6) recomendam estudar o desempenho ao longo do tempo com esse tipo de técnica antes de fixar qualquer valor.
+*Figura 1 — Faixa de variação comum da transportadora e metas de 87% e 95%. Fonte: elaboração própria com números fictícios.*
 
 ## Pesquisas sobre metas
 
@@ -63,7 +59,7 @@ Edwin Locke e Gary Latham estudaram o efeito de metas específicas e difíceis s
 
 Para a gestão da qualidade, metas numéricas geram pressão, baixam a confiança e levam à manipulação de dados e a um desempenho pior no fim (Bourne & Bourne, 2011, cap. 6). O argumento central é que a maior parte do resultado depende do processo e que a pessoa que trabalha nele tem pouco poder para alterá-lo sozinha.
 
-As posições ficam menos distantes quando se observa o que cada uma estuda. A pesquisa sobre motivação examina o esforço de quem persegue a meta e a gestão da qualidade examina a capacidade do processo. Se o entregador da transportadora já faz a rota da melhor forma possível, uma meta mais alta só pode ser atingida com outra rota, outro veículo ou outra definição de atraso. A meta ajuda quando existe esforço ou atenção a mobilizar. Quando o limite está no processo, ela precisa vir com um plano que diga o que será feito de modo diferente.
+As posições ficam menos distantes quando se observa o que cada uma estuda. A pesquisa sobre motivação examina o esforço de quem persegue a meta e a gestão da qualidade examina a capacidade do processo. Se um entregador já faz a rota da melhor forma possível, uma meta mais alta só pode ser atingida com outra rota, outro veículo ou outra definição de atraso. A meta ajuda quando existe esforço ou atenção a mobilizar. Quando o limite está no processo, ela precisa vir com um plano que diga o que será feito de modo diferente.
 
 ## Mínimo, estimativa e desafio
 
@@ -83,7 +79,7 @@ O registro dos três valores antecipa uma conversa difícil para a hora de plane
 
 ![Diagrama em duas faixas. Na primeira, três áreas leem de formas diferentes a meta de 10.000 unidades. O resultado são R$ 90 mil parados em estoque e uma falta de R$ 150 mil. A segunda traz uma régua com o mínimo, a estimativa e o desafio e indica quem usa cada valor.](../assets/images/a04-minimo-estimativa-desafio.svg)
 
-*Figura 3 — Leituras da meta única e valores que a substituem. Fonte: elaboração própria com números fictícios sobre a situação descrita por Bourne e Bourne (2011, cap. 6).*
+*Figura 2 — Leituras da meta única e valores que a substituem. Fonte: elaboração própria com números fictícios sobre a situação descrita por Bourne e Bourne (2011, cap. 6).*
 
 ### Grau de ambição da meta
 
@@ -141,13 +137,17 @@ O conjunto dessas evidências impede uma conclusão simples a favor ou contra as
 
 ![Duas linhas do tempo. O tempo registrado termina pouco antes das quatro horas. A espera do paciente começa na ambulância e continua na unidade de decisão clínica.](../assets/images/a04-relogio-da-emergencia.svg)
 
-*Figura 4 — Tempo registrado e tempo de espera na emergência inglesa. Fonte: elaboração própria a partir de Gray et al. (2015, cap. 6) e Poister et al. (2015, cap. 5).*
+*Figura 3 — Tempo registrado e tempo de espera na emergência inglesa. Fonte: elaboração própria a partir de Gray et al. (2015, cap. 6) e Poister et al. (2015, cap. 5).*
 
 A distribuição dos tempos também deve ser examinada. Se muitos casos terminam em 3 horas e 55 minutos e quase nenhum em 4 horas e 5 minutos, a equipe está trabalhando em função do limite de tempo. O percentual de pacientes atendidos dentro do prazo esconde essa concentração perto do limite de quatro horas.
 
 ## Regras de cálculo que estimulam o desvio
 
 A forma de calcular a meta pode incentivar o comportamento errado mesmo com pessoas honestas e um indicador válido.
+
+### Corrida no fim do período
+
+Quando o resultado é apurado em uma data, parte do trabalho se concentra perto dela. Na mesma emergência inglesa, Gray et al. (2015, cap. 6) relatam uma semana de medição anunciada com antecedência em que o cumprimento da meta subiu de 85% para 93%. Em uma pesquisa com médicos do setor, 56% dos hospitais apareciam com pessoal extra contratado para aqueles sete dias e 14% com cirurgias canceladas. O número era verdadeiro naquela semana e pouco dizia sobre as outras. O problema diminui quando a medição é contínua ou feita em datas que ninguém conhece antes.
 
 ### Efeito catraca
 
@@ -160,21 +160,19 @@ A conta a seguir usa valores fictícios para mostrar o raciocínio dele. Suponha
 | Registrar tudo | € 1.300.000 | € 1.625.000 | 0 |
 | Segurar parte dos pedidos | € 1.050.000 | € 1.312.500 | € 250.000 |
 
-Nos dois casos o diretor recebe o bônus de 2010. Ao segurar os pedidos, ele começa 2011 com uma meta € 312.500 menor e € 250 mil já vendidos. A empresa perde receita no ano, deixa clientes esperando e recebe uma informação falsa sobre o mercado. A própria regra de somar 25% às vendas do ano tornava previsível o comportamento do diretor.
+Nos dois casos o diretor cumpre a meta de 2010. Ao segurar os pedidos, ele começa 2011 com uma meta € 312.500 menor e € 250 mil já vendidos. A empresa perde receita no ano, deixa clientes esperando e recebe uma informação falsa sobre o mercado. A própria regra de somar 25% às vendas do ano tornava previsível o comportamento do diretor.
 
 ![Barras de vendas de 2010 e metas de 2011 em duas escolhas. Com o registro de tudo, a meta seguinte é de € 1.625.000. Com € 250.000 em pedidos segurados, ela é de € 1.312.500 e uma parte já está vendida.](../assets/images/a04-efeito-catraca.svg)
 
-*Figura 5 — Vantagem do diretor ao segurar pedidos com a regra de 25%. Fonte: elaboração própria com valores fictícios sobre o caso de Gray et al. (2015, cap. 6).*
+*Figura 4 — Vantagem do diretor ao segurar pedidos com a regra de 25%. Fonte: elaboração própria com valores fictícios sobre o caso de Gray et al. (2015, cap. 6).*
+
+A correção é definir a meta a partir do mercado e da capacidade com uma regra combinada para mais de um ano.
 
 ### Efeito limiar
 
 O efeito limiar aparece quando todos têm o mesmo valor a atingir e um prêmio fixo ao alcançá-lo. Em uma equipe fictícia, três vendedores recebem a meta de R$ 500 mil. O primeiro atende uma região forte e chega ao valor em agosto. O segundo tem condições de chegar lá em dezembro. A terceira atende uma região pequena e já sabe em março que ficará longe. A meta estimula apenas o segundo, porque o primeiro ganha pouco por continuar vendendo e a terceira desiste cedo.
 
-A correção depende da causa. Metas ajustadas ao potencial de cada região resolvem a diferença entre os vendedores. Um prêmio proporcional ao resultado evita o degrau, porque cada venda a mais conta. Para o efeito catraca, ajuda definir a meta a partir do mercado e da capacidade com uma regra combinada para mais de um ano.
-
-### Corrida no fim do período
-
-Quando o resultado é apurado em uma data, parte do trabalho se concentra perto dela. Ao tratar da emergência inglesa, Gray et al. (2015, cap. 6) relatam uma semana de medição anunciada com antecedência em que o cumprimento da meta subiu de 85% para 93%. Em uma pesquisa com médicos do setor, 56% dos hospitais apareciam com pessoal extra contratado para aqueles sete dias e 14% com cirurgias canceladas. O número era verdadeiro naquela semana e pouco dizia sobre as outras. O problema diminui quando a medição é contínua ou feita em datas que ninguém conhece antes.
+A correção depende da causa. Metas ajustadas ao potencial de cada região resolvem a diferença entre os vendedores e um prêmio proporcional ao resultado evita o degrau, porque cada venda a mais conta.
 
 ## Roteiro para definir uma meta
 
@@ -186,7 +184,7 @@ O roteiro abaixo reúne as recomendações da aula e segue de perto a ordem prop
 4. **Estude a capacidade.** Pergunte o que limita o resultado hoje e se a pessoa cobrada pode alterar esse limite.
 5. **Registre mínimo, estimativa e desafio.** Diga quem vai usar cada valor.
 6. **Defina a consequência.** Decida o que acontece se a meta for atingida, se faltar pouco ou se faltar muito.
-7. **Teste a regra de cálculo.** Procure o efeito catraca, o limiar e a corrida no fim do período.
+7. **Teste a regra de cálculo.** Procure a corrida no fim do período, o efeito catraca e o efeito limiar.
 8. **Escreva o plano de ação.** Diga o que será feito de modo diferente para que o resultado mude.
 
 Bourne e Bourne avisam que esse roteiro exige tempo e sugerem que quem não puder fazer o trabalho direito talvez obtenha mais sem meta alguma. Nesse caso, continua sendo útil acompanhar o indicador e discutir a sua evolução.
@@ -219,7 +217,7 @@ Uma biblioteca universitária fictícia tinha a meta de 95% dos livros devolvido
 
 **5.** Um cartório promete atender em até 30 minutos. O painel mostra 96% de cumprimento e as reclamações aumentam a cada mês. Uma observação feita no local mostra que a senha só é entregue quando restam poucas pessoas na frente. Use os três aspectos do caso inglês para analisar a situação do cartório e a origem das reclamações.
 
-**6.** Escreva mínimo, estimativa e desafio para o percentual de entregas no prazo da transportadora apresentada no início do texto. Suponha que ela vá trocar o sistema de rotas no segundo semestre. Justifique cada valor com base na faixa de variação comum que foi calculada para os doze meses anteriores.
+**6.** Escreva mínimo, estimativa e desafio para o percentual de entregas no prazo da transportadora fictícia da seção “Variação comum da linha de base”. Suponha que ela vá trocar o sistema de rotas no segundo semestre. Justifique cada valor com base na faixa de variação comum que foi calculada para os doze meses anteriores.
 
 ### Respostas comentadas
 
@@ -248,7 +246,13 @@ Outra resposta aceitável aponta a falta de uma linha de base com a variação d
 - Metas específicas funcionam quando há compromisso, capacidade, recursos e coerência com as outras metas.
 - Mínimo, estimativa e desafio são três valores com usos distintos e devem ser registrados separadamente.
 - Antes de adotar um parâmetro, verifique se a definição e a unidade de comparação são as mesmas e se a organização comparada tem uma estratégia parecida.
-- A regra de cálculo pode estimular o desvio, como mostram os efeitos catraca e limiar e a corrida no fim do período.
+- A regra de cálculo pode estimular o desvio, como mostram a corrida no fim do período e os efeitos catraca e limiar.
+
+O quadro-síntese traz a linha de base, o parâmetro e a meta da empresa que entrega 65% dos pedidos no prazo.
+
+![Quadro-síntese em três painéis com a linha de base de 65%, o parâmetro de referência de 80% e a meta de 85%. Cada painel traz a pergunta correspondente e indica se o valor é um fato ou uma escolha.](../assets/images/quadro-sintese-metas-e-parametros.svg)
+
+*Figura 5 — Quadro-síntese da aula de metas e parâmetros de referência. Fonte: elaboração própria com o exemplo de Niven (2014, cap. 6).*
 
 A aula seguinte trata do alinhamento entre o KPI e o objetivo estratégico. Ela mostra o que fazer quando a meta está bem calculada e o indicador é o errado.
 

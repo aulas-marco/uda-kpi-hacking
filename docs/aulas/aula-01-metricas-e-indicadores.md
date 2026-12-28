@@ -4,10 +4,6 @@
 
 O número de mortes no trânsito de um país depende de uma regra escolhida antes da contagem. A base internacional IRTAD registra as mortes ocorridas até 30 dias depois do acidente. Quando Gray et al. (2015, cap. 4) estudaram o assunto, o Vietnã contava apenas quem morria nas primeiras 24 horas e a Moldávia contava até um ano depois. Um mesmo conjunto de acidentes teria um total de mortes diferente em cada um desses registros.
 
-![Quadro-síntese em três painéis, em que o primeiro mostra as escolhas por trás de um número. O segundo mostra a métrica que recebe referência e pergunta e se torna indicador. O terceiro define validade e confiabilidade.](../assets/images/quadro-sintese-metricas-e-indicadores.svg)
-
-*Figura 1 — Quadro-síntese da aula de métricas e indicadores. Fonte: elaboração própria.*
-
 Os números que chegam a um gestor passaram por decisões desse tipo, porque alguém definiu o que entra na contagem, em que momento registrar e como fazer a conta. O relatório mostra o resultado final e raramente informa essas escolhas. Esta aula ensina a examiná-las, que é o sentido da palavra *hacking* no nome da disciplina.
 
 Ao final da leitura, você deve conseguir:
@@ -29,17 +25,69 @@ Considere uma região fictícia em que 100 pessoas sofreram acidentes graves de 
 | Até 30 dias | 60 + 24 = 84 | 16 |
 | Até um ano | 60 + 24 + 6 = 90 | 10 |
 
+O número de mortes da última linha é 50% maior que o da primeira. Quem comparasse essa região com outra que usa uma regra distinta poderia concluir que uma delas tem motoristas piores ou hospitais melhores. A conclusão estaria errada, porque a comparação teria medido a diferença entre as regras.
+
 ![Diagrama com uma barra de 100 pessoas acidentadas e três barras alinhadas. Elas mostram 60 mortes com a regra de 24 horas, 84 com a de 30 dias e 90 com a de um ano.](../assets/images/a01-regra-de-contagem.svg)
 
-*Figura 2 — As mesmas 100 pessoas contadas por três regras. Fonte: elaboração própria com números fictícios.*
-
-O número de mortes da última linha é 50% maior que o da primeira. Quem comparasse essa região com outra que usa uma regra distinta poderia concluir que uma delas tem motoristas piores ou hospitais melhores. A conclusão estaria errada, porque a comparação teria medido a diferença entre as regras.
+*Figura 1 — As mesmas 100 pessoas contadas por três regras. Fonte: elaboração própria com números fictícios.*
 
 O mesmo acontece dentro de uma empresa. O número de clientes ativos depende de quanto tempo sem comprar transforma um cliente em inativo. O de projetos atrasados depende de a data de referência ser a original ou a última renegociada. Duas filiais podem discutir por meses qual delas atende melhor até descobrir que uma conta o prazo a partir do pedido e a outra a partir da aprovação do crédito.
 
+## Definição de métrica e de indicador
+
+Os termos desta aula têm as definições a seguir.
+
+**Métrica** é uma quantidade obtida por uma regra de cálculo definida. O número de pedidos entregues no mês é uma métrica quando está escrito o que conta como pedido e o que conta como entregue.
+
+**Indicador** é uma métrica escolhida para representar um aspecto do desempenho e lida em relação a uma referência para responder a uma pergunta. Uma distribuidora fictícia de livros didáticos entregou 2.000 pedidos no mês. Esse número se torna um indicador do abastecimento das lojas quando o gerente o compara com a previsão de 2.200 pedidos para saber se elas terão livros na volta às aulas.
+
+A diferença entre os dois está no uso, porque a mesma métrica pode ser indicador para várias pessoas ou para nenhuma. O número de pedidos informa o financeiro sobre a receita esperada e informa o estoque sobre a carga de trabalho. Uma lista extensa de métricas só apoia uma decisão depois que alguém define que aspecto do trabalho cada uma representa e com que valor será comparada.
+
+| Elemento | Métrica | Indicador |
+| --- | --- | --- |
+| Exige regra de cálculo | Sim | Sim |
+| Representa um aspecto do desempenho | Ainda sem essa função | Sim, e a escolha precisa ser justificada |
+| Precisa de uma referência | Dispensa | Sim, como uma meta, um histórico ou um limite |
+| Responde a uma pergunta | Dispensa | Sim, e a pergunta deve ser declarada |
+| Exemplo da distribuidora | 2.000 pedidos entregues no mês | 2.000 pedidos entregues contra a previsão de 2.200, para saber se as lojas terão livros na volta às aulas |
+
+## Definição operacional
+
+Entre a ideia do que se quer medir e o número existe um trabalho de definição. Uma definição operacional está completa quando duas pessoas com acesso aos mesmos dados chegam ao mesmo valor sem conversar entre si. A tabela mostra o que ela precisa registrar e traz a definição dos pedidos entregues no mês pela distribuidora fictícia da seção anterior.
+
+| Item | O que registrar | Definição dos pedidos entregues no mês |
+| --- | --- | --- |
+| **O que conta** | O evento e a unidade | O pedido recebido pela loja, contado uma única vez mesmo que chegue em duas viagens |
+| **O que fica fora** | As exclusões | O pedido cancelado, o pedido devolvido por inteiro e o envio de amostras |
+| **O momento do registro** | O ponto do processo em que o evento é contado | A assinatura da loja no comprovante de entrega |
+| **A fórmula** | A conta, com numerador e denominador quando o resultado é uma razão | A soma dos comprovantes assinados do primeiro ao último dia do mês |
+| **A fonte** | O sistema ou a pessoa que registra | O comprovante assinado pela loja e digitado pela equipe de entrega |
+
+O sistema da distribuidora listava 2.145 pedidos marcados para o mês e nenhum estava a caminho no último dia. A definição retira 145 deles:
+
+- 60 foram cancelados pela loja antes da saída do caminhão.
+- 45 foram devolvidos por inteiro no recebimento.
+- 40 eram envios de amostras.
+
+O resultado é 2.145 − 145 = 2.000 pedidos entregues. Uma pessoa que contasse as saídas do caminhão usaria os mesmos dados e chegaria a 2.145 − 60 = 2.085. A diferença de 85 pedidos vem apenas da definição e a escolha entre as duas contagens depende da pergunta. As saídas representam melhor o trabalho dos caminhões e os pedidos entregues representam melhor o abastecimento das lojas.
+
+A fonte também precisa estar escrita, porque um sistema automático e uma pessoa interessada no resultado erram de modos diferentes. Nesse exemplo, a equipe de entrega digita o comprovante e a assinatura da loja permite conferir o que a equipe registrou.
+
+### A definição operacional em uma universidade
+
+Poister et al. (2015, cap. 5) mostram o mesmo trabalho com a relação entre alunos e professores de uma universidade. Para calculá-la, alguém precisa decidir se contam os alunos de tempo parcial e os alunos a distância. A mesma decisão é necessária para os professores afastados e para os que ocupam cargos administrativos.
+
+Uma universidade fictícia tem 12.000 alunos, dos quais 3.000 são de tempo parcial. Dos seus 800 professores, 200 estão afastados ou em cargos administrativos. Se todos entram na conta, a relação é de 12.000 ÷ 800 = 15 alunos por professor. Se o aluno de tempo parcial conta como meio aluno e só entram os professores que estão dando aula, a relação passa a ser de 10.500 ÷ 600 = 17,5. A segunda definição se aproxima mais do que um aluno encontra na sala. Quem lê apenas o número 15 em um folheto da universidade não tem como saber qual definição foi usada.
+
+### O uso dos termos em outros autores
+
+As definições de métrica e de indicador são uma síntese do curso e você encontrará outras. Bourne e Bourne (2011, cap. 2) usam medida e indicador de desempenho como sinônimos. Croll e Yoskovitz (2013) chamam quase tudo de métrica. O guia de indicadores do Plano Plurianual brasileiro define o indicador como um instrumento que identifica, mede e descreve aspectos de uma realidade (Ministério do Planejamento, Desenvolvimento e Gestão, 2018, p. 12).
+
+O gestor pode adotar qualquer um desses vocabulários desde que preserve a distinção entre contar alguma coisa e usar a contagem para representar um desempenho. Para a contagem, basta que a conta esteja certa. O uso como indicador exige também uma justificativa de que aquela conta representa o desempenho em questão.
+
 ## Características verdadeiras e medidas substitutas
 
-A gestão da qualidade explica esse problema. O engenheiro japonês Kaoru Ishikawa separava as características verdadeiras da qualidade das características substitutas (como citado em Austin, 1996, cap. 2). No exemplo da bobina de papel usada por um jornal, o comprador quer um papel que não rasgue durante a impressão. O único teste direto dessa qualidade é imprimir, o que consome o papel. Por isso ele mede o peso e a espessura, que são fáceis de obter e têm uma relação imperfeita com a resistência do papel.
+Mesmo com a definição operacional completa, um indicador representa apenas uma parte do que se quer conhecer. A gestão da qualidade explica esse limite. O engenheiro japonês Kaoru Ishikawa separava as características verdadeiras da qualidade das características substitutas (como citado em Austin, 1996, cap. 2). No exemplo da bobina de papel usada por um jornal, o comprador quer um papel que não rasgue durante a impressão. O único teste direto dessa qualidade é imprimir, o que consome o papel. Por isso ele mede o peso e a espessura, que são fáceis de obter e têm uma relação imperfeita com a resistência do papel.
 
 O gestor que avalia uma organização está na posição desse comprador. A satisfação de um cliente, a capacidade de inovação de uma área e a qualidade de uma aula não podem ser observadas diretamente. Registram-se no lugar delas as respostas a um questionário, o número de produtos lançados e as notas de prova. Cada um desses registros deixa de fora uma parte do que se gostaria de conhecer.
 
@@ -50,44 +98,6 @@ Gray et al. (2015, cap. 2) descrevem o risco de essa limitação ser esquecida c
 Parte da confusão vem da própria palavra desempenho, que tem mais de um sentido. Segundo Gray et al. (2015, cap. 2), ela pode indicar o resultado obtido, o modo como o trabalho foi feito ou a forma como esse trabalho é percebido por quem o avalia. Um time de futebol pode vencer com um jogo ruim que desagrada à torcida, caso em que o resultado é bom e os outros dois sentidos são ruins.
 
 Em um hospital, a taxa de recuperação dos pacientes descreve o resultado, o cumprimento dos protocolos descreve o processo e a avaliação feita pelas famílias descreve a percepção. Um diretor que pede "um indicador de desempenho do hospital" ainda não disse o que quer saber. Antes de qualquer medida, ele precisa definir qual desses sentidos importa para a decisão que vai tomar.
-
-## Definição de métrica e de indicador
-
-Os termos desta aula têm as definições a seguir.
-
-**Métrica** é uma quantidade obtida por uma regra de cálculo definida. O número de pedidos entregues no mês é uma métrica quando está escrito o que conta como pedido e o que conta como entregue.
-
-**Indicador** é uma métrica escolhida para representar um aspecto do desempenho e lida em relação a uma referência para responder a uma pergunta. Os 2.000 pedidos do mês se tornam um indicador quando o gerente os compara com a capacidade de 2.200 pedidos do estoque para saber se a equipe suporta a demanda da volta às aulas.
-
-A diferença entre os dois está no uso, porque a mesma métrica pode ser indicador para várias pessoas ou para nenhuma. O número de pedidos informa o financeiro sobre a receita esperada e informa o estoque sobre a carga de trabalho. Uma lista extensa de métricas só apoia uma decisão depois que alguém define que aspecto do trabalho cada uma representa e com que valor será comparada.
-
-| Elemento | Métrica | Indicador |
-| --- | --- | --- |
-| Exige regra de cálculo | Sim | Sim |
-| Representa um aspecto do desempenho | Ainda sem essa função | Sim, e a escolha precisa ser justificada |
-| Precisa de uma referência | Dispensa | Sim, como uma meta, um histórico ou um limite |
-| Responde a uma pergunta | Dispensa | Sim, e a pergunta deve ser declarada |
-| Exemplo | 4.100 contatos encerrados no mês | 82% dos contatos encerrados no mês, contra 78% no mês anterior, para saber se a central está absorvendo a demanda |
-
-### O uso dos termos em outros autores
-
-Essas definições são uma síntese do curso e você encontrará outras. Bourne e Bourne (2011, cap. 2) usam medida e indicador de desempenho como sinônimos. Croll e Yoskovitz (2013) chamam quase tudo de métrica. O guia de indicadores do Plano Plurianual brasileiro define o indicador como um instrumento que identifica, mede e descreve aspectos de uma realidade (Ministério do Planejamento, Desenvolvimento e Gestão, 2018, p. 12).
-
-O gestor pode adotar qualquer um desses vocabulários desde que preserve a distinção entre contar alguma coisa e usar a contagem para representar um desempenho. Para a contagem, basta que a conta esteja certa. O uso como indicador exige também uma justificativa de que aquela conta representa o desempenho em questão.
-
-## Definição operacional
-
-Entre a ideia do que se quer medir e o número existe um trabalho de definição. Poister et al. (2015, cap. 5) mostram esse trabalho com a relação entre alunos e professores de uma universidade. Para calculá-la, alguém precisa decidir se contam os alunos de tempo parcial e os alunos a distância. A mesma decisão é necessária para os professores afastados e para os que ocupam cargos administrativos.
-
-Uma universidade fictícia tem 12.000 alunos, dos quais 3.000 são de tempo parcial. Dos seus 800 professores, 200 estão afastados ou em cargos administrativos. Se todos entram na conta, a relação é de 12.000 ÷ 800 = 15 alunos por professor. Se o aluno de tempo parcial conta como meio aluno e só entram os professores que estão dando aula, a relação passa a ser de 10.500 ÷ 600 = 17,5. A segunda definição se aproxima mais do que um aluno encontra na sala. Quem lê apenas o número 15 em um folheto da universidade não tem como saber qual definição foi usada.
-
-Uma definição operacional está completa quando duas pessoas com acesso aos mesmos dados chegam ao mesmo valor sem conversar entre si. Para isso ela precisa registrar:
-
-- **O que conta:** o evento e a unidade, como "pedido entregue" medido em pedidos.
-- **O que fica fora:** as exclusões, como devoluções, pedidos cancelados ou entregas de amostras.
-- **O momento do registro:** a saída do caminhão ou a assinatura do cliente, por exemplo.
-- **A fórmula:** o numerador e o denominador.
-- **A fonte e quem registra:** um sistema automático e uma pessoa interessada no resultado erram de modos diferentes.
 
 ## A forma do número
 
@@ -119,11 +129,11 @@ No segundo plano, ele faz pequenos reparos nos quatro trechos de nota 4 e 5, que
 | Reformar os dois piores | 6,0 | 3,6 | 4,0 | 4,0 |
 | Reparar quatro trechos medianos | 6,0 | 5,4 | 4,0 | 3,0 |
 
+Uma diretoria que cobra a mediana elogiará o gerente por deixar os dois trechos perigosos como estão, porque só o reparo dos trechos medianos melhora esse indicador. A cobrança pela média dá a ele um motivo para começar pelos dois piores. Nesse exemplo, a estatística escolhida pela diretoria define em quais trechos o orçamento do ano será gasto.
+
 ![Três gráficos de barras com a média e a mediana das notas de dez trechos de estrada. O primeiro mostra a situação antes da obra. Os outros mostram a reforma dos dois piores e o reparo de quatro trechos medianos.](../assets/images/a01-media-e-mediana.svg)
 
-*Figura 3 — A escolha da estatística altera o plano escolhido. Fonte: elaboração própria a partir da ideia de Poister et al. (2015, cap. 5).*
-
-Uma diretoria que cobra a mediana elogiará o gerente por deixar os dois trechos perigosos como estão, porque só o reparo dos trechos medianos melhora esse indicador. A cobrança pela média dá a ele um motivo para começar pelos dois piores. Nesse exemplo, a estatística escolhida pela diretoria define em quais trechos o orçamento do ano será gasto.
+*Figura 2 — A escolha da estatística altera o plano escolhido. Fonte: elaboração própria a partir da ideia de Poister et al. (2015, cap. 5).*
 
 ### Razões e taxas
 
@@ -153,9 +163,11 @@ Um indicador pode ser confiável sem ser válido, como a balança que marca semp
 | Confiável e inválido | O valor é estável e discorda do que se vê no campo | Procurar uma segunda fonte, de preferência com o cliente do processo |
 | Confiável e válido | O valor é estável e muda quando o trabalho muda | Verificar se ele acompanhou uma mudança conhecida |
 
-![Três réguas com medições do mesmo peso. Os valores da primeira estão espalhados e os da segunda estão juntos em dois quilos a mais. Os da terceira estão juntos sobre o peso verdadeiro.](../assets/images/a01-confiabilidade-e-validade.svg)
+A figura aplica as três situações a balanças que pesam cinco vezes o mesmo objeto. Para a balança pouco confiável, o teste é pedir a duas pessoas que pesem o objeto e comparar os resultados. Para a confiável e inválida, o teste é pesar o objeto em outra balança. Para a confiável e válida, basta acrescentar um peso conhecido e conferir se o resultado aumenta na mesma quantidade.
 
-*Figura 4 — Confiabilidade e validade em três balanças. Fonte: elaboração própria.*
+![Três balanças com cinco pesagens do mesmo objeto. Os valores da primeira estão espalhados e os da segunda estão juntos em dois quilos a mais. Os da terceira estão juntos sobre o peso verdadeiro.](../assets/images/a01-confiabilidade-e-validade.svg)
+
+*Figura 3 — Confiabilidade e validade em três balanças. Fonte: elaboração própria.*
 
 ## Um exemplo completo na central de atendimento
 
@@ -175,7 +187,7 @@ A pesquisa com o cliente tem um limite de prazo, porque uma cobrança indevida s
 
 ![Diagrama em duas faixas, em que a primeira mostra a mesma central medida em 75%, 78% e 72% conforme a fonte. A segunda mostra a queda de 67% para 53,6% quando a solução é conferida depois da fatura.](../assets/images/a01-resolucao-no-primeiro-contato.svg)
 
-*Figura 5 — A resolução no primeiro contato vista por três fontes e confirmada depois da fatura. Fonte: elaboração própria com dados de Marr (2012, cap. 55).*
+*Figura 4 — A resolução no primeiro contato vista por três fontes e confirmada depois da fatura. Fonte: elaboração própria com dados de Marr (2012, cap. 55).*
 
 Suponha que o gerente dessa central tenha verba para um único projeto. O registro dos atendentes mostra 78% e o levaria a investir no treinamento de uma equipe que já trabalha bem. A pesquisa feita depois da fatura mostra que os atendentes prometem uma correção que o setor de cobrança não executa. Com essa informação, a verba iria para o setor de cobrança, que é onde o erro acontece.
 
@@ -230,6 +242,12 @@ A analista pode manter o percentual para cobrar as inscrições e acrescentar ou
 - Quase todo indicador é um substituto do que se quer conhecer. Ele é aceitável enquanto se sabe o que deixa de fora.
 - A forma do número depende da decisão. A média, a mediana, a taxa e o número absoluto respondem a perguntas diferentes.
 - Um indicador confiável pode ser inválido. O teste mais útil é procurar uma segunda fonte, de preferência com quem recebe o resultado do trabalho.
+
+O quadro-síntese reúne os conceitos da aula e usa como exemplo os pedidos entregues pela distribuidora, que foram definidos na seção “Definição operacional”.
+
+![Quadro-síntese em três painéis, em que o primeiro define os pedidos entregues no mês por uma distribuidora fictícia. O segundo mostra como os 2.000 pedidos se tornam um indicador. O terceiro define validade e confiabilidade.](../assets/images/quadro-sintese-metricas-e-indicadores.svg)
+
+*Figura 5 — Quadro-síntese da aula de métricas e indicadores. Fonte: elaboração própria.*
 
 A aula seguinte trata dos KPIs. Ela parte de um indicador já bem definido e examina para que pessoa e para que decisão ele é importante a ponto de merecer atenção especial.
 

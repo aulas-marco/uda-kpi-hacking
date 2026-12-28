@@ -2,13 +2,9 @@
 
 *KPI Hacking, aula 6. Material de leitura e consulta.*
 
-Um aeroporto britânico recebia muitas reclamações sobre a demora na entrega das bagagens. A gerência decidiu medir o serviço pelo tempo entre o pouso do avião e a chegada da primeira mala à esteira. O indicador melhorou de forma constante ao longo do tempo e as reclamações aumentaram. A equipe escolhia uma mala leve e a entregava ao colega mais rápido, que corria até o terminal para parar o relógio. Depois disso o restante das malas era descarregado sem pressa (Gray et al., 2015, cap. 7).
+Um banco produzia mais de sessenta relatórios semanais e poucos deles haviam mudado alguma decisão. Douglas Hubbard (2014, cap. 4) conta o caso para mostrar que muitos indicadores são escolhidos sem que se combine o que será feito quando eles mudarem.
 
-![Quadro-síntese em três painéis com os requisitos de uma decisão, as perguntas do exame da medida e os itens do contrato do indicador.](../assets/images/quadro-sintese-criterios-para-selecao.svg)
-
-*Figura 1 — Quadro-síntese da aula de critérios para seleção de indicadores. Fonte: elaboração própria.*
-
-A escolha da primeira mala tinha uma justificativa razoável. O tempo até a última depende do tamanho do avião e seria injusto comparar um voo com 500 passageiros a outro com 150. O indicador também era claro, barato e pontual. Antes de adotá-lo, a gerência não imaginou como a equipe mudaria o trabalho para melhorar o número.
+A escolha tem um segundo risco, porque as pessoas mudam o modo de trabalhar para melhorar o número pelo qual são cobradas. Um indicador claro, barato e pontual ainda pode ser melhorado por um atalho que prejudica o serviço.
 
 Esta aula reúne os critérios que permitem examinar um indicador antes que ele entre no painel. Ao final da leitura, você deve conseguir:
 
@@ -23,7 +19,7 @@ Os termos indicador e KPI são usados desde o início. Um indicador é uma métr
 
 ## Limites do SMART e dos catálogos
 
-O teste mais usado para escolher indicadores e metas é o SMART, sigla em inglês para específico, mensurável, atingível, realista e com prazo. Ele ajuda a redigir melhor o indicador e não impede uma escolha ruim. No caso do aeroporto, o tempo até a primeira mala cumpre os cinco requisitos.
+O teste mais usado para escolher indicadores e metas é o SMART, sigla em inglês para específico, mensurável, atingível, realista e com prazo. Ele ajuda a redigir melhor o indicador e não impede uma escolha ruim.
 
 Parmenter (2020, cap. 8) faz essa crítica. Uma medida SMART pode não ter relação com o que é crítico para a organização e provocar um comportamento muito prejudicial, porque o teste examina a redação e deixa de fora a finalidade e as consequências. A escolha em um catálogo de indicadores do setor tem o mesmo defeito. Ela começa pela resposta antes de alguém ter formulado a pergunta que o indicador deve responder.
 
@@ -40,7 +36,7 @@ Hubbard considera que existe uma decisão quando os requisitos a seguir são cum
 
 A frase "acompanhar a evolução das vendas" não cumpre nenhum dos quatro requisitos, porque descreve apenas o ato de olhar para o número. A frase "decidir se o próximo vendedor vai para a região Norte ou para a Sul" cumpre todos e permite dizer que dado ajudaria.
 
-Hubbard usa o mesmo argumento contra muitos painéis corporativos. As variáveis são escolhidas sem combinar o que será feito quando mudarem. Supõe-se que o gestor vai perceber a hora de agir e saberá o que fazer. Um bom painel registraria antes, por exemplo, que uma queda de 10% na receita de uma região inicia um projeto já desenhado. Ele conta também o caso de um banco que produzia mais de sessenta relatórios semanais, dos quais poucos haviam mudado alguma decisão.
+Hubbard usa o mesmo argumento contra muitos painéis corporativos. As variáveis são escolhidas sem combinar o que será feito quando mudarem. Supõe-se que o gestor vai perceber a hora de agir e saberá o que fazer. Um bom painel registraria antes, por exemplo, que uma queda de 10% na receita de uma região inicia um projeto já desenhado.
 
 ### Caso do departamento de veteranos
 
@@ -93,7 +89,7 @@ O custo da medida deve ser comparado com o valor da decisão que ela melhora. Um
 
 ### Comportamento provocado
 
-A quarta pergunta trata do comportamento que a medida pode provocar e não foi feita no caso do aeroporto. As pessoas medidas sabem que são medidas e respondem ao número. Poister et al. chamam de deslocamento de objetivos a tendência de trabalhar para o indicador em prejuízo do que ele deveria representar. Eles descrevem um programa de reabilitação profissional avaliado pelo percentual de clientes empregados. Se essa for a única medida, a equipe tem motivo para encaminhar as pessoas a empregos ruins e fáceis de conseguir e para dar preferência a quem já teria emprego sem ajuda. As pessoas com deficiências mais graves, que são a razão do programa, ficam por último.
+A quarta pergunta trata do comportamento que a medida pode provocar. As pessoas medidas sabem que são medidas e respondem ao número. Poister et al. chamam de deslocamento de objetivos a tendência de trabalhar para o indicador em prejuízo do que ele deveria representar. Eles descrevem um programa de reabilitação profissional avaliado pelo percentual de clientes empregados. Se essa for a única medida, a equipe tem motivo para encaminhar as pessoas a empregos ruins e fáceis de conseguir e para dar preferência a quem já teria emprego sem ajuda. As pessoas com deficiências mais graves, que são a razão do programa, ficam por último.
 
 A seção seguinte desenvolve essa pergunta, que tem relação direta com o sentido corrente da palavra *hacking*.
 
@@ -103,10 +99,10 @@ Gray et al. (2015, cap. 7) chamam de *gaming* a conduta que melhora a medida e s
 
 | Conduta | O que acontece | Exemplo |
 | --- | --- | --- |
-| Melhora real | O trabalho muda e o número acompanha | A equipe reorganiza o descarregamento e todas as malas chegam antes |
-| *Gaming* | O número muda por um atalho permitido pela regra | A primeira mala é entregue às pressas e as outras esperam |
-| Manipulação do registro | O fato é anotado de modo conveniente | O horário de pouso é lançado minutos depois |
-| Fraude | O dado é inventado ou apagado | Registra-se uma mala que não chegou |
+| Melhora real | O trabalho muda e o número acompanha | A equipe reorganiza as rotas e mais pedidos chegam no prazo |
+| *Gaming* | O número muda por um atalho permitido pela regra | Os pedidos fáceis saem primeiro e os que já vão atrasar ficam para depois |
+| Manipulação do registro | O fato é anotado de modo conveniente | O horário da entrega é lançado como se fosse mais cedo |
+| Fraude | O dado é inventado ou apagado | Registra-se uma entrega que não aconteceu |
 
 Segundo os autores, a probabilidade das condutas indesejadas aumenta com a pressão por resultado, com o tipo e a intensidade das metas e com o clima da organização. O risco é maior quando a meta é imposta de fora e quando há muita competição entre as pessoas. Eles não atribuem o problema a um traço de personalidade. Por isso, quem encontra um atalho em uso deve examinar a regra antes de procurar culpados.
 
@@ -129,11 +125,11 @@ O participante que propõe o atalho não está confessando nada. O exercício fu
 
 ### Contrapeso
 
-Para o atalho mais provável, escolhe-se um segundo indicador capaz de mostrá-lo. Niven (2014, cap. 6) conta o caso de uma área de tecnologia que recebeu a tarefa de reduzir os gastos com fornecedores. O responsável percebeu que a pressão por preço poderia piorar o serviço e acrescentou a satisfação dos usuários internos. Se o gasto e a satisfação caírem juntos, ele sabe que a economia está piorando o serviço.
+Para o atalho mais provável, escolhe-se um segundo indicador capaz de mostrá-lo. Niven (2014, cap. 6) conta o caso de uma área de tecnologia que recebeu a tarefa de reduzir os gastos com fornecedores. O responsável percebeu que a pressão por preço poderia piorar o serviço e acrescentou a satisfação dos usuários internos. Se o gasto cair e a satisfação se mantiver, a economia foi obtida sem perda no serviço. Se os dois caírem juntos, ele sabe que a pressão por preço está piorando o serviço.
 
 ![Duas situações com a mesma queda no gasto com fornecedores. Em uma delas a satisfação dos usuários se mantém. Na outra a satisfação cai junto.](../assets/images/a06-contrapeso.svg)
 
-*Figura 2 — Leitura do indicador principal com o contrapeso. Fonte: elaboração própria a partir do caso de Niven (2014, cap. 6).*
+*Figura 1 — Leitura do indicador principal com o contrapeso. Fonte: elaboração própria a partir do caso de Niven (2014, cap. 6).*
 
 | Indicador principal | Atalho provável | Contrapeso |
 | --- | --- | --- |
@@ -150,7 +146,7 @@ Austin (1996, cap. 7) explica por que acrescentar medidas tem alcance limitado. 
 
 ![Curva do valor entregue conforme aumenta a cobrança sobre a parte observada do trabalho. Ela sobe até um máximo e depois cai abaixo da linha que representa a ausência de medição.](../assets/images/a06-cobranca-e-valor.svg)
 
-*Figura 3 — Cobrança sobre a parte observada e valor entregue ao cliente. Fonte: elaboração própria a partir de Austin (1996, cap. 7).*
+*Figura 2 — Cobrança sobre a parte observada e valor entregue ao cliente. Fonte: elaboração própria a partir de Austin (1996, cap. 7).*
 
 A solução nesse caso é mudar o uso do número. Austin separa a medição motivacional da informacional. A primeira pretende mudar o esforço de quem é medido e a segunda pretende mostrar como o trabalho acontece. O mesmo dado pode servir às duas finalidades, embora o uso informacional se perca com facilidade. Austin conta o caso de uma área de manutenção de *software* com 400 a 500 pessoas. Depois de anos de convencimento, elas passaram a registrar os próprios erros e a afixar na parede os gráficos que ajudavam a melhorar o trabalho. Um dia o presidente passou pelo corredor, gostou do que viu e escreveu um elogio em um deles. No dia seguinte todos tinham sido retirados e ninguém voltou a afixá-los (Austin, 1996, cap. 13).
 
@@ -193,7 +189,11 @@ A linha de base citada na terceira linha é o desempenho atual do processo. O m�
 
 ### Contrato da entrega de bagagens
 
-O caso do aeroporto permite mostrar o contrato em uso com valores fictícios. A diferença de tamanho entre os aviões, que era a dificuldade original, pode ser resolvida com um padrão para cada categoria de aeronave.
+Um aeroporto britânico recebia muitas reclamações sobre a demora na entrega das bagagens. A gerência decidiu medir o serviço pelo tempo entre o pouso do avião e a chegada da primeira mala à esteira. O indicador melhorou de forma constante ao longo do tempo e as reclamações aumentaram. A equipe escolhia uma mala leve e a entregava ao colega mais rápido, que corria até o terminal para parar o relógio. Depois disso o restante das malas era descarregado sem pressa (Gray et al., 2015, cap. 7).
+
+A escolha da primeira mala tinha uma justificativa razoável. O tempo até a última depende do tamanho do avião e seria injusto comparar um voo com 500 passageiros a outro com 150. O indicador também era claro, barato e pontual. Antes de adotá-lo, a gerência não imaginou como a equipe mudaria o trabalho para melhorar o número.
+
+O tempo até a primeira mala também cumpria os cinco requisitos do SMART. O contrato a seguir usa valores fictícios e corrige a escolha da medida. A contagem começa no calço das rodas, que é o momento em que o avião é travado no pátio. A diferença de tamanho entre os aviões, que era a dificuldade original, pode ser resolvida com um padrão para cada categoria de aeronave.
 
 | Item | Registro |
 | --- | --- |
@@ -208,7 +208,7 @@ O indicador novo ainda não é perfeito, porque depende da leitura correta de um
 
 ![Três linhas do tempo. O indicador adotado termina na primeira mala e a espera do passageiro vai até a última. O indicador do contrato mede até a última mala e traz o atalho e o contrapeso.](../assets/images/a06-relogio-das-bagagens.svg)
 
-*Figura 4 — Indicador das bagagens antes e depois do contrato. Fonte: elaboração própria a partir de Gray et al. (2015, cap. 7), com valores fictícios no contrato.*
+*Figura 3 — Indicador das bagagens antes e depois do contrato. Fonte: elaboração própria a partir de Gray et al. (2015, cap. 7), com valores fictícios no contrato.*
 
 ### Manutenção e retirada
 
@@ -275,6 +275,12 @@ Outras respostas são corretas quando trazem duas alternativas reais, incerteza,
 - Todo indicador usado para cobrar pessoas tem um atalho. É preciso descobri-lo antes de adotar a medida e escolher um ou dois contrapesos.
 - Quando a distorção persiste, o número deve pesar menos na avaliação das pessoas e o detalhe deve ficar com a equipe.
 - O contrato registra as escolhas em uma página para que outra pessoa possa refazer a conta e contestar o indicador.
+
+O quadro-síntese segue a ordem do exame e mostra os requisitos da decisão, as perguntas sobre a medida e os itens do contrato.
+
+![Quadro-síntese em três painéis com os requisitos de uma decisão, as perguntas do exame da medida e os itens do contrato do indicador.](../assets/images/quadro-sintese-criterios-para-selecao.svg)
+
+*Figura 4 — Quadro-síntese da aula de critérios para seleção de indicadores. Fonte: elaboração própria.*
 
 Com esta aula termina a parte conceitual da disciplina. A aplicação prática apresenta uma empresa que perde clientes embora quase todos os 23 indicadores do seu painel estejam dentro da meta. O caso pede que os critérios sejam usados para decidir um investimento de R$ 300 mil.
 

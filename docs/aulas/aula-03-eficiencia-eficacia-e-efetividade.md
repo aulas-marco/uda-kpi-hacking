@@ -4,20 +4,30 @@
 
 Uma empresa mantinha um serviço interno de correspondência que levava documentos entre os departamentos. Para reduzir despesas, cortou as entregas pela metade e o custo do setor caiu. Os departamentos continuavam precisando dos documentos e passaram a mandar os próprios funcionários levá-los de um prédio a outro. Spitzer (2007, cap. 2) relata o caso sem identificar a empresa e informa que esse deslocamento custou bem mais do que a economia obtida.
 
-![Quadro-síntese em três painéis sobre eficiência, eficácia e efetividade. Cada painel traz a pergunta do termo, a comparação que ele faz e um exemplo em um programa de treinamento.](../assets/images/quadro-sintese-eficiencia-eficacia-efetividade.svg)
-
-*Figura 1 — Quadro-síntese da aula de eficiência, eficácia e efetividade. Fonte: elaboração própria a partir do guia de indicadores do PPA (2018, p. 17).*
-
 O gerente da correspondência tinha um indicador verdadeiro e favorável, porque o setor de fato gastava menos. Esse indicador media o custo de uma atividade e deixava sem registro o efeito dela sobre quem dependia do serviço.
 
 Os termos eficiência, eficácia e efetividade identificam que parte do trabalho um indicador mede. Ao final da leitura, você deve conseguir:
 
 - Diferenciar os três termos.
 - Localizar um indicador na cadeia que vai dos recursos aos efeitos.
-- Identificar o nível que está sem acompanhamento em um painel.
 - Explicar por que nem todo resultado deve ser cobrado de uma equipe.
+- Identificar o nível que está sem acompanhamento em um painel.
 
 O texto pode ser lido separadamente das outras aulas. Os casos sem fonte citada são fictícios e foram criados para o curso.
+
+## Subotimização
+
+O caso da correspondência que abre este texto é um exemplo de subotimização, que ocorre quando uma parte melhora o seu indicador e piora o resultado da organização. Uma versão com números fictícios mostra o mecanismo. O corte economiza R$ 8 mil por mês no setor. Em resposta, vinte departamentos gastam 15 horas mensais cada um levando documentos, com custo de R$ 45 por hora.
+
+20 × 15 × 45 = R$ 13.500 por mês
+
+A organização economizou R$ 8 mil e gastou R$ 13,5 mil, com perda mensal de R$ 5,5 mil. O relatório do setor mostra só a primeira parcela. A segunda fica dividida entre vinte orçamentos em valores pequenos demais para chamar a atenção de alguém.
+
+![Diagrama em três passos. O setor economiza R$ 8 mil, vinte departamentos gastam R$ 13,5 mil e a organização perde R$ 5,5 mil por mês.](../assets/images/a03-ganho-local.svg)
+
+*Figura 1 — Economia do setor e custo para a organização. Fonte: elaboração própria com números fictícios sobre o caso de Spitzer (2007, cap. 2).*
+
+O tempo de entrega percebido pelos departamentos teria mostrado o problema se fosse acompanhado ao lado do custo. Os termos definidos a seguir ajudam a descobrir que medida está faltando em um painel.
 
 ## As definições
 
@@ -60,10 +70,6 @@ O uso correto dos três termos depende de colocá-los sobre uma cadeia. Poister 
 
 Nessa cadeia, a eficiência fica entre os recursos e os produtos e a eficácia pode ser calculada em qualquer elo que tenha um valor planejado. A efetividade está no fim da cadeia, nos resultados que justificam a existência do programa.
 
-![Diagrama com seis elos que vão dos recursos aos resultados finais. Sob eles aparecem a posição da eficiência, da eficácia e da efetividade e quem acompanha cada parte.](../assets/images/a03-cadeia-recursos-efeitos.svg)
-
-*Figura 2 — Cadeia dos recursos aos efeitos e posição de cada termo. Fonte: elaboração própria a partir de Poister et al. (2015, cap. 3).*
-
 A leitura da cadeia do fim para o começo ajuda a conferir a lógica. Se o objetivo é reduzir afastamentos, é preciso dizer o que deve mudar no comportamento das pessoas. Depois se define o que elas precisam saber ou ter para isso e o que o programa deve entregar. Uma atividade que não aparece em nenhuma dessas respostas talvez exista apenas porque sempre foi feita.
 
 ### As medidas possíveis em cada ponto
@@ -79,7 +85,31 @@ Os elos podem ser combinados de várias formas e cada combinação tem um nome. 
 | Efetividade | Mudança no resultado final | De 24 para 15 acidentes com afastamento no ano |
 | Custo-efetividade | Recursos ÷ resultados finais | R$ 300 mil ÷ 9 acidentes evitados ≈ R$ 33,3 mil por acidente evitado |
 
-A última linha supõe que os nove acidentes a menos se devem ao programa. Se a fábrica reduziu a produção no mesmo ano, parte da queda viria daí. A conta precisaria então do ajuste apresentado adiante na seção sobre a atribuição do resultado.
+A última linha supõe que os nove acidentes a menos se devem ao programa. Se a fábrica reduziu a produção no mesmo ano, parte da queda viria daí e a conta precisaria do ajuste apresentado na seção “Atribuição do resultado”.
+
+![Diagrama com seis elos que vão dos recursos aos resultados finais. Sob eles aparece a posição da eficiência, da eficácia e da efetividade.](../assets/images/a03-cadeia-recursos-efeitos.svg)
+
+*Figura 2 — Cadeia dos recursos aos efeitos e posição de cada termo. Fonte: elaboração própria a partir de Poister et al. (2015, cap. 3).*
+
+## Atribuição do resultado
+
+Quanto mais longe um elo está das atividades, menos a equipe o controla. Poister et al. (2015, cap. 3) observam que os produtos estão em geral sob controle do gestor e que os resultados finais sofrem a influência de fatores externos. Essa distância dificulta saber a causa da mudança e também decidir quem responde por ela.
+
+A comparação entre antes e depois é insuficiente para saber se a mudança aconteceu por causa do trabalho. No programa de segurança, os acidentes caíram de 24 para 15. Se uma fábrica parecida e sem o programa passou de 20 para 18 no mesmo período, a queda dela foi de 10%. Aplicada aos 24 acidentes, essa queda levaria a cerca de 21,6 sem nenhum programa. A queda sem o programa seria portanto de 2,4 acidentes. Dos 9 acidentes a menos, restam 6,6 que podem ser atribuídos a ele. O custo por acidente evitado subiria de R$ 33,3 mil para 300 ÷ 6,6 ≈ R$ 45,5 mil. Mesmo sem o rigor de um estudo científico, essa conta já melhora a decisão sempre que existe um grupo comparável.
+
+![Barras de acidentes em duas fábricas. Sem o programa eles vão de 20 para 18. Com o programa vão de 24 para 15 e a queda se divide em 6,6 atribuíveis a ele e 2,4 que viriam de qualquer modo.](../assets/images/a03-atribuicao-do-resultado.svg)
+
+*Figura 3 — A parte da queda que pode ser atribuída ao programa. Fonte: elaboração própria com números fictícios.*
+
+A decisão sobre quem responde pelo número é um problema separado. Pode ser injusto cobrar dos dois técnicos de segurança a queda nos acidentes, porque eles não decidem a velocidade da linha. Seria pior deixar de acompanhar os acidentes, já que o programa poderia continuar por anos sem que ninguém notasse a falta de efeito.
+
+O curso adota uma distinção de Austin (1996, cap. 3) para resolver esse problema. Uma medição é motivacional quando pretende mudar o esforço de quem é medido e informacional quando pretende mostrar como o trabalho acontece para que seja melhorado. A equipe responde pelos produtos e pelos resultados próximos, que consegue influenciar. A direção acompanha o resultado final com finalidade informacional para decidir se a cadeia funciona. Esse acompanhamento orienta a continuidade e o desenho do programa e não serve de base para premiar ou punir uma pessoa isolada.
+
+| Nível | Quem acompanha | Uso principal | Frequência típica |
+| --- | --- | --- | --- |
+| Atividades e produtos | A equipe que executa | Coordenar o trabalho e corrigir desvios | Diária ou semanal |
+| Resultados próximos | A equipe e o gestor da área | Ajustar o método | Mensal ou trimestral |
+| Resultados finais | A direção | Decidir se o programa continua, muda ou termina | Semestral ou anual |
 
 ## Exemplo completo com um programa social
 
@@ -106,13 +136,13 @@ As duas primeiras linhas ficam prontas no encerramento do curso e as duas últim
 
 ![Quatro pares de barras antes e depois do corte. Custo por concluinte e concluintes melhoram no encerramento do curso. Bebês com desenvolvimento adequado e custo por bebê pioram um ano depois.](../assets/images/a03-programa-depois-do-corte.svg)
 
-*Figura 3 — As medidas do programa social antes e depois do corte de aulas. Fonte: elaboração própria com números fictícios sobre o programa descrito por Poister et al. (2015, cap. 3).*
+*Figura 4 — As medidas do programa social antes e depois do corte de aulas. Fonte: elaboração própria com números fictícios sobre o programa descrito por Poister et al. (2015, cap. 3).*
 
 O exemplo mostra também o limite da eficácia usada sozinha. A meta era de concluintes e foi cumprida. Se a meta fosse de 160 bebês com desenvolvimento adequado, a eficácia teria caído de 150 ÷ 160 = 94% para 100 ÷ 160 = 63%. A eficácia depende do que foi planejado, de modo que uma meta colocada em um elo distante do objetivo permite cumprir o plano sem chegar ao objetivo.
 
 ### Combinações possíveis
 
-A combinação entre os três níveis ajuda no diagnóstico.
+A combinação entre os três termos ajuda no diagnóstico.
 
 | Eficiência | Eficácia | Efetividade | O que investigar |
 | --- | --- | --- | --- |
@@ -122,41 +152,11 @@ A combinação entre os três níveis ajuda no diagnóstico.
 | Baixa | Alta | Baixa | A continuidade do programa |
 | Alta | Alta | Alta | A duração do efeito e o risco de atribuir ao programa o que veio de fora |
 
-## Atribuição do resultado
+## Medida de resultado ao lado da eficiência
 
-Quanto mais longe um elo está das atividades, menos a equipe o controla. Poister et al. (2015, cap. 3) observam que os produtos estão em geral sob controle do gestor e que os resultados finais sofrem a influência de fatores externos. Essa distância dificulta saber a causa da mudança e também decidir quem responde por ela.
+Quando a economia de uma equipe piora o serviço, o prejuízo pode chegar ao cliente. Spitzer (2007, cap. 2) conta o caso de uma lanchonete que media o desperdício de frango. Um gerente o levou a quase zero, porque só começava a fritar depois do pedido. Os clientes esperavam tanto que deixaram de voltar e a loja acabou fechada. O indicador de desperdício era válido para o que media e precisava ser acompanhado por uma medida da espera do cliente.
 
-A comparação entre antes e depois é insuficiente para saber se a mudança aconteceu por causa do trabalho. No programa de segurança, os acidentes caíram de 24 para 15. Se uma fábrica parecida e sem o programa passou de 20 para 18 no mesmo período, a queda dela foi de 10%. Aplicada aos 24 acidentes, essa queda levaria a cerca de 21,6 sem nenhum programa. A redução que pode ser atribuída a ele seria de 6 a 7 acidentes. O custo por acidente evitado subiria de R$ 33,3 mil para 300 ÷ 6,6 ≈ R$ 45,5 mil. Mesmo sem o rigor de um estudo científico, essa conta já melhora a decisão sempre que existe um grupo comparável.
-
-![Barras de acidentes em duas fábricas. Sem o programa eles vão de 20 para 18. Com o programa vão de 24 para 15 e a queda se divide em 6,6 atribuíveis a ele e 2,4 que viriam de qualquer modo.](../assets/images/a03-atribuicao-do-resultado.svg)
-
-*Figura 4 — A parte da queda que pode ser atribuída ao programa. Fonte: elaboração própria com números fictícios.*
-
-A decisão sobre quem responde pelo número é um problema separado. Pode ser injusto cobrar da instrutora a queda nos acidentes, porque ela não decide a velocidade da linha. Seria pior deixar de acompanhar os acidentes, já que o programa poderia continuar por anos sem que ninguém notasse a falta de efeito.
-
-O curso adota uma distinção de Austin (1996, cap. 3) para resolver esse problema. Uma medição é motivacional quando pretende mudar o esforço de quem é medido e informacional quando pretende mostrar como o trabalho acontece para que seja melhorado. A equipe responde pelos produtos e pelos resultados próximos, que consegue influenciar. A direção acompanha o resultado final com finalidade informacional para decidir se a cadeia funciona. Esse acompanhamento orienta a continuidade e o desenho do programa e não serve de base para premiar ou punir uma pessoa isolada.
-
-| Nível | Quem acompanha | Uso principal | Frequência típica |
-| --- | --- | --- | --- |
-| Atividades e produtos | A equipe que executa | Coordenar o trabalho e corrigir desvios | Diária ou semanal |
-| Resultados próximos | A equipe e o gestor da área | Ajustar o método | Mensal ou trimestral |
-| Resultados finais | A direção | Decidir se o programa continua, muda ou termina | Semestral ou anual |
-
-## Subotimização
-
-O caso da correspondência que abre este texto é um exemplo de subotimização, que ocorre quando uma parte melhora o seu indicador e piora o resultado da organização. Uma versão com números fictícios mostra o mecanismo. O corte economiza R$ 8 mil por mês no setor. Em resposta, vinte departamentos gastam 15 horas mensais cada um levando documentos, com custo de R$ 45 por hora.
-
-20 × 15 × 45 = R$ 13.500 por mês
-
-A organização economizou R$ 8 mil e gastou R$ 13,5 mil, com perda mensal de R$ 5,5 mil. O relatório do setor mostra só a primeira parcela. A segunda fica dividida entre vinte orçamentos em valores pequenos demais para chamar a atenção de alguém.
-
-![Diagrama em três passos. O setor economiza R$ 8 mil, vinte departamentos gastam R$ 13,5 mil e a organização perde R$ 5,5 mil por mês.](../assets/images/a03-ganho-local.svg)
-
-*Figura 5 — Economia do setor e custo para a organização. Fonte: elaboração própria com números fictícios sobre o caso de Spitzer (2007, cap. 2).*
-
-Spitzer (2007, cap. 2) conta outro caso com a mesma estrutura. Uma lanchonete media o desperdício de frango e um gerente o levou a quase zero, porque só começava a fritar depois do pedido. Os clientes esperavam tanto que deixaram de voltar e a loja acabou fechada. O indicador de desperdício era válido para o que media e precisava ser acompanhado por uma medida da espera do cliente.
-
-Todo indicador de eficiência precisa vir acompanhado de uma medida de resultado que mostre o deslocamento do problema. No caso da correspondência, essa medida seria o tempo de entrega percebido pelos departamentos. Na lanchonete, seria o tempo que o cliente espera entre o pedido e a entrega do frango.
+Todo indicador de eficiência precisa vir acompanhado de uma medida de resultado que mostre o deslocamento do problema. Na lanchonete, essa medida seria o tempo que o cliente espera entre o pedido e a entrega do frango.
 
 Bourne e Bourne (2011, cap. 1) descrevem ainda a situação em que a eficiência individual já é boa e o resultado continua ruim. Em um município britânico, os técnicos que analisavam licenças de construção trabalhavam bem. A demora vinha do calendário das reuniões que ratificavam as decisões. O aumento da produtividade dos técnicos teria pouco efeito para o cidadão, porque o tempo era perdido entre uma reunião e outra.
 
@@ -220,9 +220,15 @@ Com a tabela preenchida, responda:
 
 - A eficiência compara produção com recursos e a eficácia compara o alcançado com o planejado. A efetividade examina o que mudou para quem deveria ser beneficiado.
 - A cadeia que vai dos recursos aos resultados finais mostra em que ponto cada indicador se situa.
-- Um programa pode ficar mais barato e superar a meta enquanto perde efeito, principalmente quando o resultado final demora a aparecer.
 - A equipe responde pelos produtos e resultados próximos. O resultado final é acompanhado pela direção para decidir se a cadeia funciona.
+- Um programa pode ficar mais barato e superar a meta enquanto perde efeito, principalmente quando o resultado final demora a aparecer.
 - Todo indicador de eficiência precisa de uma medida de resultado ao lado que mostre se o custo foi apenas transferido.
+
+O quadro-síntese repete as três comparações com o programa de treinamento da seção “As definições”.
+
+![Quadro-síntese em três painéis sobre eficiência, eficácia e efetividade. Cada painel traz a pergunta do termo, a comparação que ele faz e um exemplo em um programa de treinamento.](../assets/images/quadro-sintese-eficiencia-eficacia-efetividade.svg)
+
+*Figura 5 — Quadro-síntese da aula de eficiência, eficácia e efetividade. Fonte: elaboração própria a partir do guia de indicadores do PPA (2018, p. 17).*
 
 A aula seguinte trata das metas e dos parâmetros de referência. Ela retoma a eficácia, que compara o alcançado com o planejado, para examinar de onde vem o valor planejado.
 
