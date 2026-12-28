@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-labelledby="title desc" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-labelledby="title desc">
   <title id="title">Quadro-síntese da aula de alinhamento entre KPI e objetivo estratégico</title>
-  <desc id="desc">Quadro com três painéis lado a lado, em que o primeiro mostra a estratégia como hipótese. O treinamento da equipe torna o atendimento mais rápido, a rapidez faz o cliente permanecer e a permanência aumenta a receita. Cada uma dessas ligações pode estar errada. O segundo mostra o mapa de sucesso com um objetivo no alto, uma condição e uma ação. O mapa é construído de cima para baixo com a pergunta como e testado de baixo para cima com a pergunta por que, que está em destaque âmbar. O terceiro traz as perguntas do teste de cada ligação. Elas são se o segundo indicador muda depois do primeiro, se outra causa afeta os dois e se há caso em que um melhorou e o outro piorou. O rodapé informa que um indicador bem calculado pode estar ligado ao objetivo errado.</desc>
+  <desc id="desc">Quadro com três painéis lado a lado, em que o primeiro mostra a estratégia como hipótese. O treinamento da equipe torna o atendimento mais rápido, a rapidez faz o cliente permanecer e a permanência aumenta a receita. Cada uma dessas ligações pode estar errada. O segundo mostra o mapa de sucesso do atacadista de materiais de construção. No alto está o objetivo de aumentar a rentabilidade. Abaixo vêm a condição de vender mais e a ação de dobrar a participação nas compras dos clientes atuais. O mapa é construído de cima para baixo com a pergunta como e testado de baixo para cima com a pergunta por que, que está em destaque âmbar. O terceiro traz as perguntas do teste de cada ligação. Elas são se o segundo indicador muda depois do primeiro, se outra causa afeta os dois e se há caso em que um melhorou e o outro piorou. O rodapé informa que um indicador bem calculado pode estar ligado ao objetivo errado.</desc>
   <defs>
     <style>
       .h1 { fill: #16243A; font-weight: 900; font-size: 56px; font-family: 'Arial Black', Arial, sans-serif; letter-spacing: 1px; }
@@ -24,42 +24,47 @@
   <rect x="40" y="180" width="500" height="665" rx="18" fill="#FFFFFF" stroke="#D5E3EA" stroke-width="2"/>
   <path d="M58 180 H522 A18 18 0 0 1 540 198 V250 H40 V198 A18 18 0 0 1 58 180 Z" fill="#16243A"/>
   <text class="ph" x="290" y="224" text-anchor="middle">ESTRATÉGIA COMO HIPÓTESE</text>
-  <rect x="90" y="276" width="400" height="74" rx="12" fill="#E8F6F8" stroke="#16243A" stroke-width="3"/>
-  <text class="lb" x="290" y="323" text-anchor="middle">Treinamento da equipe</text>
-  <line x1="290" y1="350" x2="290" y2="396" stroke="#16243A" stroke-width="4" marker-end="url(#a)"/>
-  <text class="ld" x="314" y="384">suposição</text>
-  <rect x="90" y="400" width="400" height="74" rx="12" fill="#E8F6F8" stroke="#16243A" stroke-width="3"/>
-  <text class="lb" x="290" y="447" text-anchor="middle">Atendimento mais rápido</text>
-  <line x1="290" y1="474" x2="290" y2="520" stroke="#16243A" stroke-width="4" marker-end="url(#a)"/>
-  <text class="ld" x="314" y="508">suposição</text>
-  <rect x="90" y="524" width="400" height="74" rx="12" fill="#E8F6F8" stroke="#16243A" stroke-width="3"/>
-  <text class="lb" x="290" y="571" text-anchor="middle">Cliente permanece</text>
-  <line x1="290" y1="598" x2="290" y2="644" stroke="#16243A" stroke-width="4" marker-end="url(#a)"/>
-  <text class="ld" x="314" y="632">suposição</text>
-  <rect x="90" y="648" width="400" height="74" rx="12" fill="#FFFFFF" stroke="#16243A" stroke-width="3"/>
-  <text class="lb" x="290" y="695" text-anchor="middle">Receita aumenta</text>
+  <rect x="90" y="304" width="400" height="74" rx="12" fill="#E8F6F8" stroke="#16243A" stroke-width="3"/>
+  <text class="lb" x="290" y="351" text-anchor="middle">Treinamento da equipe</text>
+  <line x1="290" y1="378" x2="290" y2="417" stroke="#16243A" stroke-width="4" marker-end="url(#a)"/>
+  <text class="ld" x="314" y="407">suposição</text>
+  <rect x="90" y="420" width="400" height="74" rx="12" fill="#E8F6F8" stroke="#16243A" stroke-width="3"/>
+  <text class="lb" x="290" y="467" text-anchor="middle">Atendimento mais rápido</text>
+  <line x1="290" y1="494" x2="290" y2="533" stroke="#16243A" stroke-width="4" marker-end="url(#a)"/>
+  <text class="ld" x="314" y="523">suposição</text>
+  <rect x="90" y="536" width="400" height="74" rx="12" fill="#E8F6F8" stroke="#16243A" stroke-width="3"/>
+  <text class="lb" x="290" y="583" text-anchor="middle">Cliente permanece</text>
+  <line x1="290" y1="610" x2="290" y2="649" stroke="#16243A" stroke-width="4" marker-end="url(#a)"/>
+  <text class="ld" x="314" y="639">suposição</text>
+  <rect x="90" y="652" width="400" height="74" rx="12" fill="#FFFFFF" stroke="#16243A" stroke-width="3"/>
+  <text class="lb" x="290" y="699" text-anchor="middle">Receita aumenta</text>
+  <text class="ok" x="290" y="284" text-anchor="middle">Exemplo de uma cadeia comum</text>
   <text class="no" x="290" y="780" text-anchor="middle">verificar cada uma das</text>
   <text class="no" x="290" y="814" text-anchor="middle">três suposições</text>
   <rect x="586" y="180" width="500" height="665" rx="18" fill="#FFFFFF" stroke="#D5E3EA" stroke-width="2"/>
   <path d="M604 180 H1068 A18 18 0 0 1 1086 198 V250 H586 V198 A18 18 0 0 1 604 180 Z" fill="#2A8A9B"/>
   <text class="ph" x="836" y="224" text-anchor="middle">MAPA DE SUCESSO</text>
-  <rect x="686" y="330" width="300" height="96" rx="14" fill="#2A8A9B" stroke="#2A8A9B" stroke-width="3"/>
-  <text class="bw" x="836" y="372" text-anchor="middle">Objetivo</text>
-  <text class="bwd" x="836" y="408" text-anchor="middle">o resultado declarado</text>
-  <line x1="836" y1="426" x2="836" y2="490" stroke="#D5E3EA" stroke-width="4"/>
-  <rect x="686" y="490" width="300" height="96" rx="14" fill="#FFFFFF" stroke="#2A8A9B" stroke-width="3"/>
-  <text class="lb" x="836" y="532" text-anchor="middle">Condição</text>
-  <text class="ld" x="836" y="568" text-anchor="middle">o que precisa acontecer</text>
-  <line x1="836" y1="586" x2="836" y2="650" stroke="#D5E3EA" stroke-width="4"/>
-  <rect x="686" y="650" width="300" height="96" rx="14" fill="#FFFFFF" stroke="#2A8A9B" stroke-width="3"/>
-  <text class="lb" x="836" y="692" text-anchor="middle">Ação</text>
-  <text class="ld" x="836" y="728" text-anchor="middle">algo concreto a fazer</text>
-  <text class="lb" x="608" y="306">como?</text>
-  <line x1="638" y1="330" x2="638" y2="742" stroke="#16243A" stroke-width="5" marker-end="url(#a)"/>
-  <text class="lb" x="1068" y="306" text-anchor="end">por quê?</text>
-  <line x1="1034" y1="746" x2="1034" y2="334" stroke="#F2B84B" stroke-width="7"/>
-  <path d="M1020 344 L1034 326 L1048 344" fill="none" stroke="#F2B84B" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-  <text class="ok" x="836" y="814" text-anchor="middle">“por que” testa cada item</text>
+  <rect x="686" y="336" width="300" height="124" rx="14" fill="#2A8A9B" stroke="#2A8A9B" stroke-width="3"/>
+  <text class="bw" x="836" y="376" text-anchor="middle">Objetivo</text>
+  <text class="bwd" x="836" y="410" text-anchor="middle">aumentar a</text>
+  <text class="bwd" x="836" y="443" text-anchor="middle">rentabilidade</text>
+  <line x1="836" y1="460" x2="836" y2="504" stroke="#D5E3EA" stroke-width="4"/>
+  <rect x="686" y="504" width="300" height="92" rx="14" fill="#FFFFFF" stroke="#2A8A9B" stroke-width="3"/>
+  <text class="lb" x="836" y="544" text-anchor="middle">Condição</text>
+  <text class="ld" x="836" y="578" text-anchor="middle">vender mais</text>
+  <line x1="836" y1="596" x2="836" y2="640" stroke="#D5E3EA" stroke-width="4"/>
+  <rect x="686" y="640" width="300" height="156" rx="14" fill="#FFFFFF" stroke="#2A8A9B" stroke-width="3"/>
+  <text class="lb" x="836" y="680" text-anchor="middle">Ação</text>
+  <text class="ld" x="836" y="714" text-anchor="middle">dobrar a participação</text>
+  <text class="ld" x="836" y="747" text-anchor="middle">nas compras de quem</text>
+  <text class="ld" x="836" y="780" text-anchor="middle">já é cliente</text>
+  <text class="ok" x="836" y="282" text-anchor="middle">Atacadista de construção</text>
+  <text class="lb" x="608" y="318">como?</text>
+  <line x1="638" y1="340" x2="638" y2="780" stroke="#16243A" stroke-width="5" marker-end="url(#a)"/>
+  <text class="lb" x="1068" y="318" text-anchor="end">por quê?</text>
+  <line x1="1034" y1="784" x2="1034" y2="344" stroke="#F2B84B" stroke-width="7"/>
+  <path d="M1020 354 L1034 336 L1048 354" fill="none" stroke="#F2B84B" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text class="ok" x="836" y="828" text-anchor="middle">“por que” testa cada item</text>
   <rect x="1132" y="180" width="500" height="665" rx="18" fill="#FFFFFF" stroke="#D5E3EA" stroke-width="2"/>
   <path d="M1150 180 H1614 A18 18 0 0 1 1632 198 V250 H1132 V198 A18 18 0 0 1 1150 180 Z" fill="#254DB8"/>
   <text class="ph" x="1382" y="224" text-anchor="middle">TESTE DE CADA LIGAÇÃO</text>
@@ -67,7 +72,7 @@
   <text class="pn" x="1204" y="350" text-anchor="middle">1</text>
   <text class="lb" x="1262" y="312">Quando o primeiro</text>
   <text class="lb" x="1262" y="350">muda, o segundo</text>
-  <text class="lb" x="1262" y="388">muda depois?</text>
+  <text class="lb" x="1262" y="388">indicador muda depois?</text>
   <line x1="1162" y1="435" x2="1602" y2="435" stroke="#D5E3EA" stroke-width="1.5"/>
   <circle cx="1204" cy="530" r="30" fill="#254DB8"/>
   <text class="pn" x="1204" y="540" text-anchor="middle">2</text>
@@ -77,6 +82,6 @@
   <circle cx="1204" cy="720" r="30" fill="#254DB8"/>
   <text class="pn" x="1204" y="730" text-anchor="middle">3</text>
   <text class="lb" x="1262" y="692">Há caso em que</text>
-  <text class="lb" x="1262" y="730">um melhorou e</text>
-  <text class="lb" x="1262" y="768">o outro piorou?</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2MzgwMGJmOC1mNWNhLTQ4MTgtYTE2Ny05OTlkZmNiZTY0MzIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFK0tPgRPhx/h3Ml27wSNMoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0NGQ1OTgwOC1iYjJlLTQ5NDctYjJhMy1jNWZlNzAyNTlkOGRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoKE20b+TLQLdmomlMGCjSIQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggIwGRHOGXCSN+Rt0UzIJe9vscUw4mBtcRxfpRQaObQDGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGum7uumIQqh5uI+pjSD0YMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJS2l+CYoKO6MNQ9381/jixCzNBZ1jQwuty5My+g0S2JZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR3UZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjYzODAwYmY4LWY1Y2EtNDgxOC1hMTY3LTk5OWRmY2JlNjQzMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjU1MjUyZjNlLTIxODYtNGUyZi04N2ZlLWE4ZmUwMGQxYmNhZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAjAZEc4ZcJI35G3RTMgl72+xxTDiYG1xHF+lFBo5tAMaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggV7ji3Xg4OUZ0njFm9B+OqMun6GnYfeyC5q5gHjxCMK+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggw2dwTtGxFl1Tyu5Ol/iPcp4ZbjsMtaKLvUg/6g5af0N0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMSVJcV/+6a1XLpqKgO2hWXVeM0ZJ3mL0HcTpyUzGW9WQTS/IGgiyC4jpOHexSUKphKheyZaMLwW+R6bGS3Z04M=</c2pa:manifest></metadata></svg>
+  <text class="lb" x="1262" y="730">o primeiro melhorou</text>
+  <text class="lb" x="1262" y="768">e o segundo piorou?</text>
+</svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-labelledby="title desc" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" role="img" aria-labelledby="title desc">
   <title id="title">Quadro-síntese da aula de métricas e indicadores</title>
-  <desc id="desc">Quadro com três painéis lado a lado, em que o primeiro painel tem o título Definição operacional e lista o que ela registra. Os itens são o que conta e o que fica fora, o momento do registro, a fórmula e a fonte com quem registra. O segundo painel tem o título Da métrica ao indicador e mostra a métrica de 2.000 pedidos no mês com o que falta para ela se tornar um indicador. A referência é a capacidade de 2.200 pedidos do estoque. A pergunta é se a equipe suporta a demanda da volta às aulas. O indicador aparece em destaque âmbar. O terceiro painel tem o título Validade e confiabilidade. Um indicador válido representa o que afirma representar e um indicador confiável repete o resultado quando a mesma situação é medida de novo. Um alerta em vermelho traz a balança que marca sempre dois quilos a mais, que é confiável no resultado e inválida como medida do peso. O rodapé informa que quase todo indicador é um substituto do que se quer conhecer.</desc>
+  <desc id="desc">Quadro com três painéis lado a lado sobre os pedidos entregues por uma distribuidora fictícia. O primeiro painel traz a definição operacional da métrica pedidos entregues no mês. Conta o pedido recebido pela loja e ficam fora os cancelados, os devolvidos e as amostras. O registro acontece na assinatura do comprovante. A fórmula é a soma dos comprovantes assinados no mês e a fonte é o comprovante digitado pela equipe de entrega. De 2.145 pedidos marcados para o mês saem 145 e restam 2.000. O segundo painel mostra esses 2.000 pedidos com o que falta para eles se tornarem um indicador. A referência é a previsão de 2.200 pedidos. A pergunta é se as lojas terão livros na volta às aulas. O indicador aparece em destaque âmbar. O terceiro painel tem o título Validade e confiabilidade. Um indicador válido representa o que afirma representar e um indicador confiável repete o resultado quando a mesma situação é medida de novo. Um alerta em vermelho traz a balança que marca sempre dois quilos a mais, que é confiável no resultado e inválida como medida do peso. O rodapé informa que quase todo indicador é um substituto do que se quer conhecer.</desc>
   <defs>
     <style>
       .h1 { fill: #16243A; font-weight: 900; font-size: 56px; font-family: 'Arial Black', Arial, sans-serif; letter-spacing: 1px; }
@@ -18,32 +18,35 @@
   </defs>
   <rect width="1672" height="941" fill="#F7FBFC"/>
   <text class="h1" x="836" y="92" text-anchor="middle">MÉTRICAS E INDICADORES</text>
-  <text class="sub" x="836" y="140" text-anchor="middle">Todo número de gestão resulta de escolhas feitas antes da conta</text>
+  <text class="sub" x="836" y="140" text-anchor="middle">Exemplo dos pedidos entregues no mês por uma distribuidora fictícia</text>
   <text class="ft" x="836" y="897" text-anchor="middle">Quase todo indicador é um substituto do que se quer conhecer</text>
   <rect x="40" y="180" width="500" height="665" rx="18" fill="#FFFFFF" stroke="#D5E3EA" stroke-width="2"/>
   <path d="M58 180 H522 A18 18 0 0 1 540 198 V250 H40 V198 A18 18 0 0 1 58 180 Z" fill="#16243A"/>
   <text class="ph" x="290" y="224" text-anchor="middle">DEFINIÇÃO OPERACIONAL</text>
-  <line x1="100" y1="330" x2="100" y2="770" stroke="#D5E3EA" stroke-width="3"/>
-  <circle cx="100" cy="322" r="23" fill="#16243A"/>
-  <text class="pn" x="100" y="331" text-anchor="middle">1</text>
-  <text class="lb" x="140" y="315">O que conta</text>
-  <text class="ld" x="140" y="349">o evento e a unidade</text>
-  <circle cx="100" cy="434" r="23" fill="#16243A"/>
-  <text class="pn" x="100" y="443" text-anchor="middle">2</text>
-  <text class="lb" x="140" y="427">O que fica fora</text>
-  <text class="ld" x="140" y="461">devoluções e cancelados</text>
-  <circle cx="100" cy="546" r="23" fill="#16243A"/>
-  <text class="pn" x="100" y="555" text-anchor="middle">3</text>
-  <text class="lb" x="140" y="539">O momento do registro</text>
-  <text class="ld" x="140" y="573">saída ou entrega</text>
-  <circle cx="100" cy="658" r="23" fill="#16243A"/>
-  <text class="pn" x="100" y="667" text-anchor="middle">4</text>
-  <text class="lb" x="140" y="651">A fórmula</text>
-  <text class="ld" x="140" y="685">numerador e denominador</text>
-  <circle cx="100" cy="770" r="23" fill="#16243A"/>
-  <text class="pn" x="100" y="779" text-anchor="middle">5</text>
-  <text class="lb" x="140" y="763">A fonte</text>
-  <text class="ld" x="140" y="797">sistema ou pessoa</text>
+  <text class="ok" x="290" y="288" text-anchor="middle">Pedidos entregues no mês</text>
+  <line x1="100" y1="350" x2="100" y2="730" stroke="#D5E3EA" stroke-width="3"/>
+  <circle cx="100" cy="354" r="23" fill="#16243A"/>
+  <text class="pn" x="100" y="363" text-anchor="middle">1</text>
+  <text class="lb" x="140" y="347">O que conta</text>
+  <text class="ld" x="140" y="381">pedido recebido pela loja</text>
+  <circle cx="100" cy="448" r="23" fill="#16243A"/>
+  <text class="pn" x="100" y="457" text-anchor="middle">2</text>
+  <text class="lb" x="140" y="441">O que fica fora</text>
+  <text class="ld" x="140" y="475">cancelado, devolvido e amostra</text>
+  <circle cx="100" cy="542" r="23" fill="#16243A"/>
+  <text class="pn" x="100" y="551" text-anchor="middle">3</text>
+  <text class="lb" x="140" y="535">O momento do registro</text>
+  <text class="ld" x="140" y="569">assinatura do comprovante</text>
+  <circle cx="100" cy="636" r="23" fill="#16243A"/>
+  <text class="pn" x="100" y="645" text-anchor="middle">4</text>
+  <text class="lb" x="140" y="629">A fórmula</text>
+  <text class="ld" x="140" y="663">soma dos assinados no mês</text>
+  <circle cx="100" cy="730" r="23" fill="#16243A"/>
+  <text class="pn" x="100" y="739" text-anchor="middle">5</text>
+  <text class="lb" x="140" y="723">A fonte</text>
+  <text class="ld" x="140" y="757">comprovante de entrega</text>
+  <line x1="70" y1="782" x2="510" y2="782" stroke="#D5E3EA" stroke-width="1.5"/>
+  <text class="ok" x="290" y="822" text-anchor="middle">2.145 marcados − 145 fora = 2.000</text>
   <rect x="586" y="180" width="500" height="665" rx="18" fill="#FFFFFF" stroke="#D5E3EA" stroke-width="2"/>
   <path d="M604 180 H1068 A18 18 0 0 1 1086 198 V250 H586 V198 A18 18 0 0 1 604 180 Z" fill="#2A8A9B"/>
   <text class="ph" x="836" y="224" text-anchor="middle">DA MÉTRICA AO INDICADOR</text>
@@ -52,13 +55,13 @@
   <text class="ok" x="836" y="436" text-anchor="middle">MÉTRICA</text>
   <line x1="616" y1="460" x2="1056" y2="460" stroke="#D5E3EA" stroke-width="1.5"/>
   <text class="lb" x="626" y="504">+ referência</text>
-  <text class="ld" x="626" y="540">capacidade de 2.200 pedidos</text>
+  <text class="ld" x="626" y="540">previsão de 2.200 pedidos</text>
   <text class="lb" x="626" y="594">+ pergunta</text>
-  <text class="ld" x="626" y="630">A equipe suporta a demanda</text>
-  <text class="ld" x="626" y="664.32">da volta às aulas?</text>
+  <text class="ld" x="626" y="630">As lojas terão livros</text>
+  <text class="ld" x="626" y="664.32">na volta às aulas?</text>
   <rect x="616" y="700" width="440" height="112" rx="14" fill="#FFFFFF" stroke="#F2B84B" stroke-width="4"/>
   <text class="lb" x="836" y="746" text-anchor="middle">INDICADOR</text>
-  <text class="ld" x="836" y="784" text-anchor="middle">com referência e pergunta</text>
+  <text class="ld" x="836" y="784" text-anchor="middle">do abastecimento das lojas</text>
   <rect x="1132" y="180" width="500" height="665" rx="18" fill="#FFFFFF" stroke="#D5E3EA" stroke-width="2"/>
   <path d="M1150 180 H1614 A18 18 0 0 1 1632 198 V250 H1132 V198 A18 18 0 0 1 1150 180 Z" fill="#254DB8"/>
   <text class="ph" x="1382" y="224" text-anchor="middle">VALIDADE E CONFIABILIDADE</text>
@@ -81,4 +84,4 @@
   <text class="ld" x="1382" y="698" text-anchor="middle">A balança que marca</text>
   <text class="ld" x="1382" y="734" text-anchor="middle">sempre dois quilos a mais</text>
   <text class="ld" x="1382" y="770" text-anchor="middle">não mede o peso certo</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4YjZjOTg4Yy01MzdiLTQxMmItOWU3Mi01ZmZjODM5ZDllNjIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFdBQ8ODopfYm+lDiYx40aoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxZTE0ZDZmYy00NzdkLTRmMjktYmNlZi0wZDdlYjM5YmVmZGNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoYsKHxuFzsu3SE4D3nWzXhQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggZUrazFQPaR4/GuT2JcszDhA9TS02+k6j2opEOYAUk/+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHTxik3reMMWuLfxaLaBXNMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIP4XUgfYzkxkJA234w0j4Dnu2gb89KEEQqOJsqAz1CMiZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRwaZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjhiNmM5ODhjLTUzN2ItNDEyYi05ZTcyLTVmZmM4MzlkOWU2Mi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjk1NDMzN2ZjLTBhOGMtNGE2OC04MjYxLTZjYzlhM2ZmMTAxM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBlStrMVA9pHj8a5PYlyzMOED1NLTb6TqPaikQ5gBST/6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggHD2MC5kStrVdDRGMgHNieoPJlfmkGRQ0WAUh2AM5SoqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggohjDvapC4i5GFE7ATb7Ulm2KOUVqlHnhqOWcOrbKgHd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHQHUZrKvlWpNsO6ptSHvoF8THJb5a6uy1s2wocbK5jUs1XyS4PHFG1OuCxw/ITwi9xxsMs8AyPGSYR2hwYatwI=</c2pa:manifest></metadata></svg>
+</svg>
