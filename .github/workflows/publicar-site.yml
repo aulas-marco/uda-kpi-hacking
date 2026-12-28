@@ -1,0 +1,80 @@
+name: Publicar site no GitHub Pages
+
+# Em push na main: testa, constrói e publica no GitHub Pages.
+# Em pull request: só testa e constrói (modo estrito) e anexa o site como
+# artefato para baixar e conferir. Pull request nunca publica.
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Um grupo por referência: o push na main cancela o push anterior da main,
+# e um pull request nunca cancela a publicação da main.
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obter o conteúdo do repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+          cache: pip
+
+      - name: Instalar as dependências
+        run: pip install -r requirements.txt
+
+      - name: Executar os testes
+        run: python -m unittest discover -s tests -v
+
+      - name: Construir o site
+        run: zensical build --strict
+
+      - name: Preparar o site para publicação
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Anexar o site do pull request para conferência
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-do-pull-request
+          path: site
+          retention-days: 7
+
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # Este passo consulta a configuração do Pages e precisa de "pages: write",
+      # que só este job tem. No job de build ele falharia (a leitura retorna 404).
+      - name: Configurar o GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Publicar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
