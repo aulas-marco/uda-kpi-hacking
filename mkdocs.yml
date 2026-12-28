@@ -1,0 +1,70 @@
+site_name: KPI Hacking
+site_description: Material de leitura e consulta da disciplina KPI Hacking, Definindo as Métricas que Realmente Importam, do IEC PUC Minas
+site_url: https://aulas-marco.github.io/uda-kpi-hacking/
+use_directory_urls: true
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: pt-BR
+  icon:
+    logo: lucide/chart-column
+  favicon: assets/favicon.svg
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/sun
+        name: Alternar para o modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/moon
+        name: Alternar para o modo claro
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - search.suggest
+
+extra_css:
+  - stylesheets/curso.css
+
+extra:
+  generator: false
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - tables
+  - footnotes
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.magiclink
+
+nav:
+  - Início: index.md
+  - Aulas:
+      - "Aula 1. Métricas e indicadores": aulas/aula-01-metricas-e-indicadores.md
+      - "Aula 2. KPIs": aulas/aula-02-kpis.md
+      - "Aula 3. Eficiência, eficácia e efetividade": aulas/aula-03-eficiencia-eficacia-e-efetividade.md
+      - "Aula 4. Metas e parâmetros de referência": aulas/aula-04-metas-e-parametros-de-referencia.md
+      - "Aula 5. Alinhamento entre KPI e objetivo estratégico": aulas/aula-05-alinhamento-entre-kpi-e-objetivo-estrategico.md
+      - "Aula 6. Critérios para seleção de indicadores": aulas/aula-06-criterios-para-selecao-de-indicadores.md
+  - Aplicação prática:
+      - "Distribuidora de material escolar": aplicacao-pratica/distribuidora-de-material-escolar.md
+  - Referência:
+      - Bibliografia: referencia/bibliografia.md
