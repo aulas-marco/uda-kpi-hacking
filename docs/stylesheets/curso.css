@@ -1,0 +1,511 @@
+/* Tema do site da disciplina KPI Hacking, para Zensical.
+   Adaptado do tema do repositório arkhibr/workshops-ia-agentica: mesmas cores,
+   tipografia, banner e cartões, sem o logotipo. */
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=swap");
+
+/* ───────── Tokens comuns ───────── */
+:root {
+  --curso-petroleo: #0e5a6e;
+  --curso-petroleo-escuro: #0a3d4d;
+  --curso-menta: #3ddc97;
+  --curso-menta-hover: #2fc983;
+  --curso-menta-texto: #06302a; /* texto sobre a menta */
+  --curso-radius: 16px;
+  --curso-radius-banner: 24px;
+  --curso-font-heading: "Montserrat", "Inter", system-ui, sans-serif;
+}
+
+/* ───────── Modo claro ───────── */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #0e5a6e;
+  --md-primary-fg-color--light: #2b7a8f;
+  --md-primary-fg-color--dark: #0a3d4d;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
+
+  --md-accent-fg-color: #0b6a80;
+  --md-accent-fg-color--transparent: rgba(11, 106, 128, 0.1);
+  --md-accent-bg-color: #3ddc97;
+  --md-accent-bg-color--light: rgba(61, 220, 151, 0.6);
+
+  --md-default-bg-color: #fafcfc;
+  --md-default-fg-color: #0f2a33;
+  --md-default-fg-color--light: #475f69;
+  --md-default-fg-color--lighter: rgba(15, 42, 51, 0.32);
+  --md-default-fg-color--lightest: rgba(15, 42, 51, 0.07);
+
+  --md-typeset-color: #0f2a33;
+  --md-typeset-a-color: #0b6a80;
+  --md-typeset-mark-color: rgba(61, 220, 151, 0.3);
+
+  --md-code-bg-color: #eef4f5;
+  --md-code-fg-color: #0f2a33;
+  --md-code-hl-color: rgba(61, 220, 151, 0.22);
+  --md-code-hl-color--light: rgba(61, 220, 151, 0.1);
+  --md-code-hl-keyword-color: #0e5a6e;
+  --md-code-hl-string-color: #0b6a45;
+  --md-code-hl-number-color: #b54600;
+  --md-code-hl-function-color: #5b3fa0;
+  --md-code-hl-constant-color: #5b3fa0;
+  --md-code-hl-special-color: #b54600;
+  --md-code-hl-name-color: #0f2a33;
+  --md-code-hl-operator-color: #475f69;
+  --md-code-hl-punctuation-color: #475f69;
+  --md-code-hl-comment-color: #56686f;
+  --md-code-hl-generic-color: #475f69;
+  --md-code-hl-variable-color: #475f69;
+
+  --md-footer-bg-color: #0e5a6e;
+  --md-footer-bg-color--dark: #0a3d4d;
+  --md-footer-fg-color: #ffffff;
+  --md-footer-fg-color--light: rgba(255, 255, 255, 0.78);
+  --md-footer-fg-color--lighter: rgba(255, 255, 255, 0.65);
+}
+
+/* ───────── Modo escuro (verde-petróleo profundo) ───────── */
+[data-md-color-scheme="slate"] {
+  --md-hue: 190;
+  --md-primary-fg-color: #0d1a1f;
+  --md-primary-fg-color--light: #14262d;
+  --md-primary-fg-color--dark: #0a1418;
+  --md-primary-bg-color: #e8f1f3;
+  --md-primary-bg-color--light: rgba(232, 241, 243, 0.7);
+
+  --md-accent-fg-color: #5fe0b0;
+  --md-accent-fg-color--transparent: rgba(95, 224, 176, 0.1);
+  --md-accent-bg-color: #3ddc97;
+  --md-accent-bg-color--light: rgba(61, 220, 151, 0.6);
+
+  --md-default-bg-color: #0d1a1f;
+  --md-default-bg-color--light: rgba(13, 26, 31, 0.54);
+  --md-default-bg-color--lighter: rgba(13, 26, 31, 0.26);
+  --md-default-bg-color--lightest: rgba(13, 26, 31, 0.07);
+  --md-default-fg-color: #e8f1f3;
+  --md-default-fg-color--light: #9fb4bb;
+  --md-default-fg-color--lighter: rgba(232, 241, 243, 0.32);
+  --md-default-fg-color--lightest: rgba(232, 241, 243, 0.08);
+
+  --md-typeset-color: #e8f1f3;
+  --md-typeset-a-color: #5fe0b0;
+  --md-typeset-mark-color: rgba(61, 220, 151, 0.25);
+
+  --md-code-bg-color: #14262d;
+  --md-code-fg-color: #e8f1f3;
+  --md-code-hl-color: rgba(61, 220, 151, 0.2);
+  --md-code-hl-color--light: rgba(61, 220, 151, 0.1);
+  --md-code-hl-keyword-color: #7ab8d4;
+  --md-code-hl-string-color: #8fe3b4;
+  --md-code-hl-number-color: #ff9f5e;
+  --md-code-hl-function-color: #c3a6ff;
+  --md-code-hl-constant-color: #c3a6ff;
+  --md-code-hl-special-color: #ff9f5e;
+  --md-code-hl-name-color: #e8f1f3;
+  --md-code-hl-operator-color: #9fb4bb;
+  --md-code-hl-punctuation-color: #9fb4bb;
+  --md-code-hl-comment-color: #8aa0a8;
+  --md-code-hl-generic-color: #9fb4bb;
+  --md-code-hl-variable-color: #9fb4bb;
+
+  --md-footer-bg-color: #0a1418;
+  --md-footer-bg-color--dark: #070e11;
+  --md-footer-fg-color: #e8f1f3;
+  --md-footer-fg-color--light: #9fb4bb;
+  --md-footer-fg-color--lighter: #8aa0a8;
+}
+
+/* ───────── Tipografia e legibilidade ─────────
+   O tamanho e a entrelinha do texto do corpo são os padrões do Zensical
+   (sem sobrescrita). Aqui ficam só os títulos e a coluna de leitura. */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: var(--curso-font-heading);
+  color: var(--md-default-fg-color);
+  letter-spacing: -0.02em;
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.md-typeset h2 {
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.md-typeset h3,
+.md-typeset h4 {
+  font-weight: 600;
+}
+
+/* Coluna de leitura: teto de largura proporcional ao tamanho padrão do texto */
+.md-content__inner {
+  max-width: 43rem;
+}
+
+.md-header__title,
+.md-nav__title,
+.md-tabs__link {
+  font-family: var(--curso-font-heading);
+}
+
+/* ───────── Cabeçalho e abas (claro, com vidro) ───────── */
+.md-header,
+.md-tabs {
+  backdrop-filter: blur(14px);
+}
+
+[data-md-color-scheme="default"] .md-header,
+[data-md-color-scheme="default"] .md-tabs {
+  background-color: rgba(250, 252, 252, 0.85);
+}
+
+[data-md-color-scheme="slate"] .md-header,
+[data-md-color-scheme="slate"] .md-tabs {
+  background-color: rgba(13, 26, 31, 0.85);
+}
+
+.md-tabs__link {
+  font-weight: 500;
+}
+
+/* Um só indicador da aba ativa: borda de 2px na base do item, no verde de
+   destaque de cada modo (substitui a borda do tema). */
+.md-tabs__item--active {
+  border-bottom: 2px solid var(--md-accent-fg-color);
+}
+
+.md-tabs__item--active .md-tabs__link {
+  font-weight: 600;
+}
+
+/* ───────── Detalhes ───────── */
+.md-typeset blockquote {
+  border-inline-start: 0.2rem solid var(--curso-menta) !important;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset pre > code,
+.md-typeset .admonition,
+.md-typeset details,
+.md-typeset table:not([class]) {
+  border-radius: 12px;
+}
+
+.md-typeset code {
+  border-radius: 6px;
+}
+
+.md-nav__link--active {
+  font-weight: 600;
+}
+
+/* Foco visível dos elementos em geral */
+:focus-visible {
+  outline: 2px solid var(--md-accent-bg-color);
+  outline-offset: 2px;
+}
+
+[data-md-color-scheme="default"] :focus-visible {
+  outline-color: #0b6a80;
+}
+
+/* ───────── Botões (todos os estados) ─────────
+   O tema reduz a opacidade para 0.8 no hover e no foco, o que derrubava o
+   contraste do texto. Aqui a opacidade fica em 1 e o estado muda só pela
+   cor de fundo, sempre com texto acima de 4,5:1. */
+.md-typeset .md-button {
+  border-radius: 999px;
+  padding: 0.65em 1.8em;
+  font-weight: 600;
+  opacity: 1;
+}
+
+.md-typeset .md-button:hover,
+.md-typeset .md-button:focus {
+  opacity: 1;
+}
+
+/* Primário: menta com texto verde-escuro */
+.md-typeset .md-button--primary,
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus {
+  color: var(--curso-menta-texto);
+  border-color: transparent;
+}
+
+.md-typeset .md-button--primary {
+  background-color: var(--curso-menta);
+}
+
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus {
+  background-color: var(--curso-menta-hover);
+}
+
+/* Secundário: contorno visível, texto na cor principal, fundo mais forte no hover */
+.md-typeset .md-button:not(.md-button--primary),
+.md-typeset .md-button:not(.md-button--primary):hover,
+.md-typeset .md-button:not(.md-button--primary):focus {
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .md-button:not(.md-button--primary) {
+  background-color: transparent;
+  border: 1px solid var(--md-default-fg-color--light);
+}
+
+.md-typeset .md-button:not(.md-button--primary):hover,
+.md-typeset .md-button:not(.md-button--primary):focus {
+  background-color: rgba(15, 42, 51, 0.09);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .md-button:not(.md-button--primary):hover,
+[data-md-color-scheme="slate"] .md-typeset .md-button:not(.md-button--primary):focus {
+  background-color: rgba(232, 241, 243, 0.14);
+}
+
+/* Foco do teclado: anel duplo. Funciona sobre o botão menta, sobre o banner
+   e sobre a página clara e escura. */
+.md-typeset .md-button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--curso-menta-texto), 0 0 0 4px #ffffff;
+}
+
+[data-md-color-scheme="default"] .md-typeset .md-button:not(.md-button--primary):focus-visible {
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #0f2a33;
+}
+
+/* Alto contraste do sistema (forced colors): o navegador remove sombras e
+   cores, então o foco volta a ser um contorno do sistema. */
+@media (forced-colors: active) {
+  .md-typeset .md-button {
+    border: 1px solid ButtonText;
+  }
+
+  .md-typeset .md-button:focus-visible {
+    box-shadow: none;
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}
+
+/* ───────── Home: banner ───────── */
+.md-typeset .curso-banner {
+  margin: 0 0 2rem;
+  padding: 3rem 2.5rem;
+  border: 1px solid transparent;
+  border-radius: var(--curso-radius-banner);
+  background:
+    radial-gradient(60% 90% at 90% 0%, rgba(61, 220, 151, 0.45), transparent 70%),
+    linear-gradient(135deg, var(--curso-petroleo) 0%, var(--curso-petroleo-escuro) 100%);
+  box-shadow: 0 18px 40px -20px rgba(14, 90, 110, 0.55);
+  color: #ffffff;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .curso-banner {
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: none;
+}
+
+.md-typeset .curso-banner h1 {
+  margin: 0 0 0.6rem;
+  color: #ffffff;
+}
+
+.md-typeset .curso-banner p {
+  max-width: 34rem;
+  margin: 0 0 1.4rem;
+  color: #d6eef2;
+  font-size: 0.9rem;
+}
+
+.md-typeset .curso-banner .md-button {
+  margin: 0;
+}
+
+/* ───────── Home: cartões ───────── */
+.md-typeset .curso-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.md-typeset .curso-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1.4rem 1.5rem;
+  border: 1px solid rgba(15, 42, 51, 0.08);
+  border-radius: var(--curso-radius);
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(15, 42, 51, 0.05);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .curso-card {
+  border-color: rgba(232, 241, 243, 0.08);
+  background: #14262d;
+  box-shadow: none;
+}
+
+.md-typeset .curso-card:hover,
+.md-typeset .curso-card:focus-within {
+  border-color: var(--curso-menta);
+  box-shadow: 0 12px 28px -14px rgba(14, 90, 110, 0.45);
+  transform: translateY(-2px);
+}
+
+.md-typeset .curso-card__section {
+  margin-bottom: 0.3rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.md-typeset .curso-card h3 {
+  margin: 0 0 0.4rem;
+}
+
+.md-typeset .curso-card h3 a {
+  color: var(--md-default-fg-color);
+  text-decoration: none;
+}
+
+.md-typeset .curso-card h3 a:hover {
+  text-decoration: underline;
+}
+
+.md-typeset .curso-card p {
+  margin: 0 0 0.8rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .curso-card__link {
+  margin-top: auto;
+  color: var(--md-accent-fg-color);
+  font-weight: 600;
+}
+
+/* Cartão inteiro clicável */
+.md-typeset .curso-card__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+@media (max-width: 44.9375em) {
+  .md-typeset .curso-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .md-typeset .curso-banner {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .md-typeset .curso-banner .md-button {
+    display: block;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+
+  .md-typeset .curso-card:hover,
+  .md-typeset .curso-card:focus-within {
+    transform: none;
+  }
+}
+
+/* ───────── Home em largura total e cartões com ícone ───────── */
+.md-content__inner:has(.curso-banner) {
+  max-width: none;
+}
+
+.md-typeset .curso-cards {
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+.md-typeset .curso-card__icon {
+  display: inline-flex;
+  width: 2.2rem;
+  height: 2.2rem;
+  margin-bottom: 0.8rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: var(--md-accent-fg-color--transparent);
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset .curso-card__icon svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  fill: none;
+  stroke: currentcolor;
+}
+
+/* Segundo botão no banner: contorno claro sobre o fundo petróleo */
+[data-md-color-scheme] .md-typeset .curso-banner .md-button.curso-banner__secondary,
+[data-md-color-scheme] .md-typeset .curso-banner .md-button.curso-banner__secondary:hover,
+[data-md-color-scheme] .md-typeset .curso-banner .md-button.curso-banner__secondary:focus {
+  margin-left: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  background-color: transparent;
+  color: #ffffff;
+}
+
+[data-md-color-scheme] .md-typeset .curso-banner .md-button.curso-banner__secondary:hover,
+[data-md-color-scheme] .md-typeset .curso-banner .md-button.curso-banner__secondary:focus {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+[data-md-color-scheme] .md-typeset .curso-banner .md-button.curso-banner__secondary:focus-visible {
+  box-shadow: 0 0 0 2px var(--curso-menta-texto), 0 0 0 4px #ffffff;
+}
+
+@media (max-width: 44.9375em) {
+  [data-md-color-scheme] .md-typeset .curso-banner .md-button.curso-banner__secondary {
+    margin: 0.6rem 0 0;
+  }
+}
+
+/* ───────── Avisos: ícones com contraste no modo claro ─────────
+   Os ícones usam a cor padrão do tema (clara demais sobre o fundo tingido do
+   título). No modo claro, cada tipo ganha uma versão mais escura. */
+[data-md-color-scheme="default"] .md-typeset :is(.note) > :is(.admonition-title, summary)::before { background-color: #1a56c4; }
+[data-md-color-scheme="default"] .md-typeset :is(.abstract, .summary, .tldr) > :is(.admonition-title, summary)::before { background-color: #005e8f; }
+[data-md-color-scheme="default"] .md-typeset :is(.info, .todo) > :is(.admonition-title, summary)::before { background-color: #00677a; }
+[data-md-color-scheme="default"] .md-typeset :is(.tip, .hint, .important) > :is(.admonition-title, summary)::before { background-color: #00695c; }
+[data-md-color-scheme="default"] .md-typeset :is(.success, .check, .done) > :is(.admonition-title, summary)::before { background-color: #00692c; }
+[data-md-color-scheme="default"] .md-typeset :is(.question, .help, .faq) > :is(.admonition-title, summary)::before { background-color: #3a7300; }
+[data-md-color-scheme="default"] .md-typeset :is(.warning, .caution, .attention) > :is(.admonition-title, summary)::before { background-color: #8a4b00; }
+[data-md-color-scheme="default"] .md-typeset :is(.failure, .fail, .missing) > :is(.admonition-title, summary)::before { background-color: #b3261e; }
+[data-md-color-scheme="default"] .md-typeset :is(.danger, .error) > :is(.admonition-title, summary)::before { background-color: #b00020; }
+[data-md-color-scheme="default"] .md-typeset :is(.bug) > :is(.admonition-title, summary)::before { background-color: #a8003f; }
+[data-md-color-scheme="default"] .md-typeset :is(.example) > :is(.admonition-title, summary)::before { background-color: #5b35c9; }
+[data-md-color-scheme="default"] .md-typeset :is(.quote, .cite) > :is(.admonition-title, summary)::before { background-color: #5f5f5f; }
+
+/* ───────── Página 404 ───────── */
+.md-typeset .curso-404 {
+  padding: 2rem 0;
+  text-align: left;
+}
+
+.md-typeset .curso-404__code {
+  margin: 0;
+  color: var(--md-accent-fg-color);
+  font-family: var(--curso-font-heading);
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1;
+}
