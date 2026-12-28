@@ -101,6 +101,30 @@ class BibliografiaTest(unittest.TestCase):
                     self.assertIn(referencia, bibliografia)
 
 
+class FigurasTest(unittest.TestCase):
+    def test_toda_figura_tem_texto_alternativo_e_legenda_numerada(self):
+        for pagina in CONTEUDO:
+            linhas = ler(pagina).splitlines()
+            numero = 0
+            for i, linha in enumerate(linhas):
+                if not linha.startswith("!["):
+                    continue
+                numero += 1
+                with self.subTest(pagina=pagina.name, figura=numero):
+                    self.assertRegex(linha, r"^!\[[^\]]{40,}\]\(\.\./assets/images/[\w-]+\.svg\)$")
+                    self.assertTrue(linhas[i + 2].startswith(f"*Figura {numero} — "))
+
+    def test_todo_svg_tem_titulo_e_descricao_e_aparece_em_uma_pagina(self):
+        conteudo = "".join(ler(p) for p in CONTEUDO)
+        for svg in sorted((DOCS / "assets" / "images").glob("*.svg")):
+            with self.subTest(svg=svg.name):
+                texto = ler(svg)
+                self.assertIn('<title id="title">', texto)
+                self.assertIn('<desc id="desc">', texto)
+                self.assertEqual(1, conteudo.count(f"images/{svg.name})"))
+
+
+
 class ProjetoTest(unittest.TestCase):
     def test_o_zensical_esta_fixado_em_versao_exata(self):
         self.assertRegex(ler(RAIZ / "requirements.txt"), r"(?m)^zensical==\d+\.\d+\.\d+$")
